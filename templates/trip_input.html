@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div style="display: flex; justify-content: center; margin-top: 2rem;">
+    <div class="card" style="width: 100%; max-width: 600px;">
+        <h2>Plan Your Next Adventure, {{ name }}!</h2>
+        <p style="opacity: 0.8; margin-bottom: 20px;">Tell us your preferences and we'll craft the perfect itinerary within your budget.</p>
+        
+        <form method="POST" action="{{ url_for('result') }}" style="display: flex; flex-direction: column; gap: 15px;">
+            <div class="input-group">
+                <label>Destination City</label>
+                <select name="city" required style="padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border-color); background: transparent; color: var(--text-primary);">
+                    <option value="Delhi" style="color: black;">Delhi</option>
+                    <option value="Mumbai" style="color: black;">Mumbai</option>
+                    <option value="Bangalore" style="color: black;">Bangalore</option>
+                    <option value="Hyderabad" style="color: black;">Hyderabad</option>
+                    <option value="Kolkata" style="color: black;">Kolkata</option>
+                    <option value="Goa" style="color: black;">Goa</option>
+                    <option value="Manali" style="color: black;">Manali</option>
+                    <!-- Add more as needed based on data -->
+                </select>
+            </div>
+            
+            <div style="display: flex; gap: 15px;">
+                <div class="input-group" style="flex: 1;">
+                    <label>Number of Days</label>
+                    <input type="number" name="days" min="1" max="30" value="3" required>
+                </div>
+                <div class="input-group" style="flex: 1;">
+                    <label>Number of People</label>
+                    <input type="number" name="people" min="1" max="20" value="2" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Total Budget (₹)</label>
+                <input type="number" name="budget" min="1000" step="500" value="15000" required>
+            </div>
+
+            <div class="input-group">
+                <label>Preferred Place Types (Comma separated)</label>
+                <input type="text" name="preferences" placeholder="e.g. Temple, Historical, Beach">
+            </div>
+
+            <div class="input-group">
+                <label>Accommodation Preference</label>
+                <select name="stay_type" style="padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border-color); background: transparent; color: var(--text-primary);">
+                    <option value="" style="color: black;">Any</option>
+                    <option value="Hotel" style="color: black;">Hotel</option>
+                    <option value="Homestay" style="color: black;">Homestay</option>
+                    <option value="GuestHouse" style="color: black;">Guest House</option>
+                    <option value="Luxury Camps" style="color: black;">Luxury Camps</option>
+                    <option value="Boutique Hotel" style="color: black;">Boutique Hotel</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: 10px; font-size: 1.1em; padding: 1rem;">Generate Itinerary ✈️</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

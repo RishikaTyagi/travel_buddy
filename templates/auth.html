@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="card" style="width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: 20px;">
+        <h2 id="auth-title">Welcome Back</h2>
+        
+        {% if error %}
+            <div class="error-blob">{{ error }}</div>
+        {% endif %}
+        {% if register_error %}
+            <div class="error-blob">{{ register_error }}</div>
+        {% endif %}
+
+        <!-- Login Form -->
+        <form id="login-form" method="POST" action="{{ url_for('login') }}" class="auth-form" {% if register_error %}style="display:none;"{% endif %}>
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" name="password" required>
+            </div>
+            <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Login</button>
+            <p style="text-align: center; font-size: 0.9em;">Don't have an account? <a href="#" onclick="toggleAuth(event)">Register here</a></p>
+        </form>
+
+        <!-- Register Form -->
+        <form id="register-form" method="POST" action="{{ url_for('register') }}" class="auth-form" {% if not register_error %}style="display:none;"{% endif %}>
+            <div class="input-group">
+                <label>Name</label>
+                <input type="text" name="name" required>
+            </div>
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label>Phone</label>
+                <input type="text" name="phone">
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" name="password" required>
+            </div>
+            <div class="input-group" style="flex-direction: row; gap: 10px;">
+                <div style="flex: 1;">
+                    <label>Gender</label>
+                    <select name="gender" style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border-color); background: transparent; color: var(--text-primary);">
+                        <option value="Male" style="color: black;">Male</option>
+                        <option value="Female" style="color: black;">Female</option>
+                        <option value="Other" style="color: black;">Other</option>
+                    </select>
+                </div>
+                <div style="flex: 1;">
+                    <label>Age</label>
+                    <input type="number" name="age" style="width: 100%;">
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Register</button>
+            <p style="text-align: center; font-size: 0.9em;">Already have an account? <a href="#" onclick="toggleAuth(event)">Login here</a></p>
+        </form>
+    </div>
+</div>
+
+<script>
+    function toggleAuth(e) {
+        e.preventDefault();
+        const loginForm = document.getElementById('login-form');
+        const registerForm = document.getElementById('register-form');
+        const title = document.getElementById('auth-title');
+        
+        if (loginForm.style.display === 'none') {
+            loginForm.style.display = 'flex';
+            registerForm.style.display = 'none';
+            title.innerText = 'Welcome Back';
+        } else {
+            loginForm.style.display = 'none';
+            registerForm.style.display = 'flex';
+            title.innerText = 'Create Account';
+        }
+    }
+    {% if register_error %}
+        document.getElementById('auth-title').innerText = 'Create Account';
+    {% endif %}
+</script>
+{% endblock %}

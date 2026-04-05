@@ -1,0 +1,409 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<style>
+    .result-grid {
+        display: grid;
+        grid-template-columns: 1fr 300px;
+        gap: 20px;
+        position: relative;
+    }
+    
+    .budget-panel {
+        position: sticky;
+        top: 80px;
+        background: var(--card-bg);
+        border: 2px solid var(--border-color);
+        padding: 20px;
+        border-radius: 12px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    
+    .status-badge {
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-weight: bold;
+        font-size: 0.9em;
+        text-align: center;
+        margin-top: 10px;
+        display: inline-block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .status-badge.ok { background-color: #2ecc71; color: #fff; }
+    .status-badge.near { background-color: #f1c40f; color: #000; }
+    .status-badge.over { background-color: #e74c3c; color: #fff; }
+    
+    .day-section {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        padding: 20px;
+        border-radius: 12px;
+        margin-top: 20px;
+        backdrop-filter: blur(10px);
+    }
+    
+    .item-card {
+        display: flex;
+        align-items: center;
+        background: rgba(0,0,0,0.05);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 10px;
+        margin-top: 15px;
+        gap: 15px;
+        transition: transform 0.2s;
+    }
+    .item-card:hover {
+        transform: translateY(-2px);
+    }
+    
+    [data-theme="dark"] .item-card {
+        background: rgba(255,255,255,0.05);
+    }
+    
+    .item-img {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        border-radius: 8px;
+        background: #ccc;
+    }
+    
+    .item-info {
+        flex: 1;
+    }
+    
+    .item-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .btn-sm {
+        padding: 5px 10px;
+        font-size: 0.8em;
+    }
+    
+    .badge {
+        background: var(--accent-color);
+        color: white;
+        padding: 3px 8px;
+        border-radius: 12px;
+        font-size: 0.7em;
+        font-weight: bold;
+    }
+
+    #modal-overlay {
+        display: none;
+        position: fixed;
+        top:0; left:0; width:100%; height:100%;
+        background: rgba(0,0,0,0.5);
+        backdrop-filter: blur(5px);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    #modal-content {
+        background: var(--bg-primary);
+        color: var(--text-primary);
+        padding: 20px;
+        border-radius: 12px;
+        width: 90%;
+        max-width: 500px;
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+    
+    .alt-item {
+        border-bottom: 1px solid var(--border-color);
+        padding: 10px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    @media(max-width: 768px) {
+        .result-grid { grid-template-columns: 1fr; }
+        .budget-panel { position: static; }
+        .item-card { flex-direction: column; text-align: center; }
+        .item-img { width: 100%; height: 150px; }
+    }
+</style>
+
+<div class="result-grid">
+    <!-- Left Column: Itinerary -->
+    <div id="itinerary-container">
+        <!-- Stay Card Global -->
+        <h2 style="margin-top: 0;">Accommodation</h2>
+        <div class="item-card" id="stay-card">
+            <img src="{{ data.stay.image_url }}" class="item-img" alt="Stay">
+            <div class="item-info">
+                <h3>{{ data.stay.Accomadation_Type }} in {{ data.stay.City }}</h3>
+                <p>Est. Price: <span class="badge">₹{{ data.stay.Accomdation_Cost }}</span></p>
+            </div>
+            <div class="item-actions">
+                <button class="btn btn-secondary btn-sm" onclick="openAlternatives('stay', '{{ data.stay.Accomadation_Type }}', 0, 0)">Change Stay</button>
+            </div>
+        </div>
+
+        <h2 style="margin-top: 30px;">Day-wise Itinerary</h2>
+        
+        {% for day_plan in data.itinerary %}
+        <div class="day-section">
+            <h3>Day {{ day_plan.day }}</h3>
+            
+            <div style="display:flex; flex-direction:column; gap:10px;">
+                <!-- Places -->
+                <h4>Places to Visit</h4>
+                {% for place in day_plan.places %}
+                <div class="item-card" id="place-card-{{ loop.index0 }}-{{ day_plan.day }}">
+                    <img src="{{ place.image_url }}" class="item-img" alt="Place">
+                    <div class="item-info">
+                        <h4 style="margin:0;">{{ place.Name }} <span class="badge">{{ place.Type }}</span></h4>
+                        <p style="margin:5px 0; font-size:0.9em; opacity:0.8;">Entry: ₹{{ place.get('Entrance Fee in INR', 0) }} | Time: {{ place.get('time needed to visit in hrs', '?') }} hrs</p>
+                        <p style="margin:0; font-size:0.9em;">⭐ {{ place.get('Google review rating', 'N/A') }} | Best Time: {{ place.get('Best Time to visit', 'N/A') }}</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="btn btn-secondary btn-sm" onclick="openAlternatives('place', '{{ place.safe_name }}', {{ loop.index0 }}, {{ day_plan.day }})">Swap</button>
+                    </div>
+                </div>
+                {% endfor %}
+
+                <!-- Food -->
+                <h4>Dining Experiences</h4>
+                {% for food in day_plan.food %}
+                <div class="item-card" id="food-card-{{ loop.index0 }}-{{ day_plan.day }}">
+                    <img src="{{ food.image_url }}" class="item-img" alt="Food">
+                    <div class="item-info">
+                        <h4 style="margin:0;">{{ food.Restaurant }} <span class="badge">Meal {{ loop.index }}</span></h4>
+                        <p style="margin:5px 0; font-size:0.9em; opacity:0.8;">Avg Price: ₹{{ food.Price }}</p>
+                        <p style="margin:0; font-size:0.9em;">⭐ {{ food.get('Avg ratings', 'N/A') }} | {{ food.get('Food type', '')[:40] }}...</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="btn btn-secondary btn-sm" onclick="openAlternatives('food', '{{ food.safe_name }}', {{ loop.index0 }}, {{ day_plan.day }})">Swap</button>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <!-- Right Column: Budget Panel -->
+    <div>
+        <div class="budget-panel">
+            <h2>Trip Summary</h2>
+            
+            <div id="budget-status" class="status-badge {% if 'Over' in data.status %}over{% elif 'Near' in data.status %}near{% else %}ok{% endif %}">
+                {{ data.status }}
+            </div>
+            
+            <hr style="border-color: var(--border-color); margin: 20px 0;">
+            
+            <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+                <span>Total Budget Limit:</span>
+                <strong>₹{{ params.budget }}</strong>
+            </div>
+            
+            <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+                <span>Calculated Cost:</span>
+                <strong id="ui-total-cost">₹{{ data.total_cost }}</strong>
+            </div>
+            
+            <div style="display:flex; justify-content:space-between; margin-bottom:10px; font-size:0.9em; opacity:0.8;">
+                <span>Per Person:</span>
+                <strong id="ui-pp-cost">₹{{ data.per_person_cost }}</strong>
+            </div>
+            
+            <hr style="border-color: var(--border-color); margin: 20px 0;">
+            
+            <h4 style="margin-bottom:10px;">Breakdown</h4>
+            <div style="display:flex; justify-content:space-between; font-size:0.9em; margin-bottom:5px;">
+                <span>Accommodation:</span>
+                <span id="ui-stay-cost">₹{{ data.breakdown.stay_cost }}</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:0.9em; margin-bottom:5px;">
+                <span>Places/Activities:</span>
+                <span id="ui-places-cost">₹{{ data.breakdown.places_cost }}</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; font-size:0.9em;">
+                <span>Dining:</span>
+                <span id="ui-food-cost">₹{{ data.breakdown.food_cost }}</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal for Swapping -->
+<div id="modal-overlay">
+    <div id="modal-content">
+        <h2 id="modal-title">Select Alternative</h2>
+        <div id="modal-list">
+            Loading...
+        </div>
+        <button class="btn btn-secondary" style="margin-top:20px; width:100%;" onclick="closeModal()">Cancel</button>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Hold the live state in JS to perform swaps and re-calc API calls easily
+    // Note: To support full page re-render cleanly without a complex SPA framework, 
+    // we'll actually let the server do the heavy lifting of state, or we orchestrate it here.
+    // For this build, we syncstate back to the server with a POST, or we just mutate our local json and submit a re-render.
+    
+    // We will save the complex State locally:
+    let tripData = {{ data | tojson | safe }};
+    const city = "{{ params.city }}";
+    
+    let currentSwapTarget = { type: null, idx: null, day: null };
+
+    function openAlternatives(type, currentName, idx, day) {
+        currentSwapTarget = { type, idx, day };
+        document.getElementById('modal-overlay').style.display = 'flex';
+        document.getElementById('modal-list').innerHTML = 'Loading alternatives from logic engine...';
+        
+        fetch(`/api/alternatives?city=${encodeURIComponent(city)}&type=${type}&current_name=${encodeURIComponent(currentName)}`)
+            .then(res => res.json())
+            .then(alts => {
+                const listDiv = document.getElementById('modal-list');
+                listDiv.innerHTML = '';
+                if(alts.length === 0) {
+                    listDiv.innerHTML = '<p>No alternatives found in dataset.</p>';
+                    return;
+                }
+                
+                alts.forEach(alt => {
+                    const div = document.createElement('div');
+                    div.className = 'alt-item';
+                    
+                    let name = "", price = "";
+                    if(type === 'place') {
+                        name = alt.Name;
+                        price = `₹${alt['Entrance Fee in INR'] || 0}`;
+                    } else if(type === 'food') {
+                        name = alt.Restaurant;
+                        price = `₹${alt.Price || 0}`;
+                    } else if(type === 'stay') {
+                        name = alt.Accomadation_Type;
+                        price = `₹${alt.Accomdation_Cost}`;
+                    }
+                    
+                    div.innerHTML = `
+                        <div>
+                            <strong>${name}</strong><br>
+                            <span style="font-size:0.8em; opacity:0.8;">Cost: ${price}</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm" onclick='applySwap(${JSON.stringify(alt)})'>Select</button>
+                    `;
+                    listDiv.appendChild(div);
+                });
+            });
+    }
+
+    function closeModal() {
+        document.getElementById('modal-overlay').style.display = 'none';
+    }
+
+    function applySwap(newItem) {
+        closeModal();
+        let { type, idx, day } = currentSwapTarget;
+        
+        // Mutate local state
+        if (type === 'stay') {
+            tripData.stay = newItem;
+        } else if (type === 'place') {
+            tripData.itinerary[day-1].places[idx] = newItem;
+        } else if (type === 'food') {
+            tripData.itinerary[day-1].food[idx] = newItem;
+        }
+        
+        // Prepare data for recalculate API
+        let flatPlaces = [];
+        let flatFood = [];
+        tripData.itinerary.forEach(d => {
+            flatPlaces = flatPlaces.concat(d.places);
+            flatFood = flatFood.concat(d.food);
+        });
+        
+        fetch('/api/recalculate', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                stay: tripData.stay,
+                places: flatPlaces,
+                food: flatFood
+            })
+        })
+        .then(res => res.json())
+        .then(newData => {
+            // Update tracking panel
+            document.getElementById('ui-total-cost').innerText = `₹${newData.total_cost}`;
+            document.getElementById('ui-pp-cost').innerText = `₹${newData.per_person_cost.toFixed(2)}`;
+            document.getElementById('ui-stay-cost').innerText = `₹${newData.breakdown.stay_cost}`;
+            document.getElementById('ui-places-cost').innerText = `₹${newData.breakdown.places_cost}`;
+            document.getElementById('ui-food-cost').innerText = `₹${newData.breakdown.food_cost}`;
+            
+            const badge = document.getElementById('budget-status');
+            badge.innerText = newData.status;
+            badge.className = 'status-badge ' + (newData.status.includes('Over') ? 'over' : (newData.status.includes('Near') ? 'near' : 'ok'));
+            
+            // Render specific DOM node Directly
+            if (type === 'stay') {
+                const stayCard = document.getElementById('stay-card');
+                if (stayCard) {
+                    stayCard.innerHTML = `
+                        <img src="${newItem.image_url}" class="item-img" alt="Stay">
+                        <div class="item-info">
+                            <h3>${newItem.Accomadation_Type} in ${newItem.City}</h3>
+                            <p>Est. Price: <span class="badge">₹${newItem.Accomdation_Cost}</span></p>
+                        </div>
+                        <div class="item-actions">
+                            <button class="btn btn-secondary btn-sm" onclick="openAlternatives('stay', '${newItem.Accomadation_Type}', 0, 0)">Change Stay</button>
+                        </div>
+                    `;
+                }
+            } else if (type === 'place') {
+                const placeCard = document.getElementById(`place-card-${idx}-${day}`);
+                if (placeCard) {
+                    placeCard.innerHTML = `
+                        <img src="${newItem.image_url}" class="item-img" alt="Place">
+                        <div class="item-info">
+                            <h4 style="margin:0;">${newItem.Name} <span class="badge">${newItem.Type}</span></h4>
+                            <p style="margin:5px 0; font-size:0.9em; opacity:0.8;">Entry: ₹${newItem['Entrance Fee in INR'] || 0} | Time: ${newItem['time needed to visit in hrs'] || '?'} hrs</p>
+                            <p style="margin:0; font-size:0.9em;">⭐ ${newItem['Google review rating'] || 'N/A'} | Best Time: ${newItem['Best Time to visit'] || 'N/A'}</p>
+                        </div>
+                        <div class="item-actions">
+                            <button class="btn btn-secondary btn-sm" onclick="openAlternatives('place', '${newItem.Name.replace(/'/g, "\\'")}', ${idx}, ${day})">Swap</button>
+                        </div>
+                    `;
+                }
+            } else if (type === 'food') {
+                const foodCard = document.getElementById(`food-card-${idx}-${day}`);
+                if (foodCard) {
+                    // Quick Meal hack
+                    const mealIndex = idx + 1;
+                    placeCardHTML = `
+                        <img src="${newItem.image_url}" class="item-img" alt="Food">
+                        <div class="item-info">
+                            <h4 style="margin:0;">${newItem.Restaurant} <span class="badge">Meal ${mealIndex}</span></h4>
+                            <p style="margin:5px 0; font-size:0.9em; opacity:0.8;">Avg Price: ₹${newItem.Price}</p>
+                            <p style="margin:0; font-size:0.9em;">⭐ ${newItem['Avg ratings'] || 'N/A'} | ${(newItem['Food type'] || '').substring(0,40)}...</p>
+                        </div>
+                        <div class="item-actions">
+                            <button class="btn btn-secondary btn-sm" onclick="openAlternatives('food', '${newItem.Restaurant.replace(/'/g, "\\'")}', ${idx}, ${day})">Swap</button>
+                        </div>
+                    `;
+                    foodCard.innerHTML = placeCardHTML;
+                }
+            }
+        });
+    }
+</script>
+{% endblock %}

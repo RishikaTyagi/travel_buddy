@@ -1,0 +1,2202 @@
+[
+  {
+    "City": "Manali",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 -5000"
+  },
+  {
+    "City": "Manali",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Manali",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Manali",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Manali",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Leh Ladakh",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Leh Ladakh",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Leh Ladakh",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Leh Ladakh",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Leh Ladakh",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Coorg",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Coorg",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Coorg",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Coorg",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Coorg",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Andaman",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 10000"
+  },
+  {
+    "City": "Andaman",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Andaman",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Andaman",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Andaman",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Lakshadweep",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "5000 -20000"
+  },
+  {
+    "City": "Lakshadweep",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "3000 - 2000"
+  },
+  {
+    "City": "Lakshadweep",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Lakshadweep",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "3000 -5000"
+  },
+  {
+    "City": "Lakshadweep",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 10000"
+  },
+  {
+    "City": "Srinagar",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 7000"
+  },
+  {
+    "City": "Srinagar",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Srinagar",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Srinagar",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Srinagar",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Gangtok",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Gangtok",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Gangtok",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Gangtok",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Gangtok",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Munnar",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Munnar",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Munnar",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Munnar",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Munnar",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Varkala",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Varkala",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Varkala",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Varkala",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Varkala",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mcleodganj",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Mcleodganj",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Mcleodganj",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Mcleodganj",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Mcleodganj",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Rishikesh",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Rishikesh",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "500 -2000"
+  },
+  {
+    "City": "Rishikesh",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "?400 - 500"
+  },
+  {
+    "City": "Rishikesh",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Rishikesh",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Alleppey",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Alleppey",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Alleppey",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Alleppey",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Alleppey",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Darjeeling",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Darjeeling",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Darjeeling",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Darjeeling",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Darjeeling",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Nainital",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Nainital",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Nainital",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Nainital",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Nainital",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Shimla",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Shimla",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Shimla",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Shimla",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Shimla",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Ooty",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Ooty",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Ooty",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Ooty",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Ooty",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mussoorie",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mussoorie",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Mussoorie",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Mussoorie",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Mussoorie",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kodaikanal",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kodaikanal",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kodaikanal",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Kodaikanal",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kodaikanal",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Dalhousie",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Dalhousie",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Dalhousie",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Dalhousie",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Dalhousie",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Pachmarhi",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Pachmarhi",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Pachmarhi",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Pachmarhi",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Pachmarhi",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Varanasi",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Varanasi",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Varanasi",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Varanasi",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Varanasi",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Agra",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 10000"
+  },
+  {
+    "City": "Agra",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Agra",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Agra",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Agra",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kolkata",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Kolkata",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Kolkata",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kolkata",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kolkata",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Jodhpur",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 10000"
+  },
+  {
+    "City": "Jodhpur",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Jodhpur",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Jodhpur",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Jodhpur",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Amritsar",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Amritsar",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Amritsar",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Amritsar",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Amritsar",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mount Abu",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mount Abu",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Mount Abu",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Mount Abu",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Mount Abu",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Wayanad",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Wayanad",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Wayanad",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Wayanad",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Wayanad",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Pondicherry",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Pondicherry",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Pondicherry",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Pondicherry",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Pondicherry",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Khajuraho",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Khajuraho",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Khajuraho",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Khajuraho",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Khajuraho",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Chennai",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Chennai",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Chennai",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Chennai",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Chennai",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Vaishno Devi",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Vaishno Devi",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Vaishno Devi",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Vaishno Devi",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Vaishno Devi",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Ajanta and Ellora Caves",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Ajanta and Ellora Caves",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Ajanta and Ellora Caves",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Ajanta and Ellora Caves",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Ajanta and Ellora Caves",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Haridwar",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Haridwar",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Haridwar",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Haridwar",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Haridwar",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kanyakumari",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kanyakumari",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kanyakumari",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Kanyakumari",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kanyakumari",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Pune",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Pune",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Pune",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Pune",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Pune",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kochi",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kochi",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kochi",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Kochi",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kochi",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kanha National Park",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Kanha National Park",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Kanha National Park",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kanha National Park",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kanha National Park",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mysore",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mysore",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Mysore",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Mysore",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Mysore",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Chandigarh",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Chandigarh",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Chandigarh",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Chandigarh",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Chandigarh",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Hampi",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Hampi",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Hampi",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Hampi",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Hampi",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Gulmarg",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Gulmarg",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Gulmarg",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Gulmarg",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Gulmarg",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Almora",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Almora",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Almora",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Almora",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Almora",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Shirdi",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Shirdi",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Shirdi",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Shirdi",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Shirdi",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Auli",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Auli",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Auli",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Auli",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Auli",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Madurai",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Madurai",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Madurai",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Madurai",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Madurai",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Amarnath",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Amarnath",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Amarnath",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Amarnath",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Amarnath",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Bodh Gaya",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Bodh Gaya",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Bodh Gaya",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Bodh Gaya",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Bodh Gaya",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mahabaleshwar",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mahabaleshwar",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Mahabaleshwar",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Mahabaleshwar",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Mahabaleshwar",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Visakhapatnam",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Visakhapatnam",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Visakhapatnam",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Visakhapatnam",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Visakhapatnam",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kasol",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Kasol",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Kasol",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kasol",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kasol",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Nashik",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Nashik",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Nashik",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Nashik",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Nashik",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Tirupati",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Tirupati",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Tirupati",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Tirupati",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Tirupati",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Ujjain",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Ujjain",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Ujjain",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Ujjain",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Ujjain",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Jim Corbett National Park",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Jim Corbett National Park",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Jim Corbett National Park",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Jim Corbett National Park",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Jim Corbett National Park",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Gwalior",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Gwalior",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Gwalior",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Gwalior",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Gwalior",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mathura",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Mathura",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "500 -6000"
+  },
+  {
+    "City": "Mathura",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Mathura",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Mathura",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Jog Falls",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Jog Falls",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Jog Falls",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Jog Falls",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Jog Falls",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Alibaug",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Alibaug",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Alibaug",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Alibaug",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Alibaug",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Rameshwaram",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Rameshwaram",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Rameshwaram",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Rameshwaram",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Rameshwaram",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Vrindavan",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Vrindavan",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Vrindavan",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Vrindavan",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Vrindavan",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Coimbatore",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Coimbatore",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Coimbatore",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Coimbatore",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Coimbatore",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Lucknow",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Lucknow",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Lucknow",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Lucknow",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Lucknow",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Digha",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Digha",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Digha",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Digha",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Digha",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Dharamshala",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Dharamshala",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Dharamshala",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Dharamshala",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Dharamshala",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kovalam",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Kovalam",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Kovalam",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kovalam",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kovalam",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kaziranga National Park",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kaziranga National Park",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kaziranga National Park",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Kaziranga National Park",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kaziranga National Park",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Madikeri",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Madikeri",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Madikeri",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Madikeri",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Madikeri",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Matheran",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Matheran",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Matheran",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Matheran",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Matheran",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Ranthambore",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Ranthambore",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Ranthambore",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Ranthambore",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Ranthambore",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Agartala",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Agartala",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Agartala",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Agartala",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Agartala",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Khandala",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Khandala",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Khandala",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Khandala",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Khandala",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kalimpong",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Kalimpong",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Kalimpong",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kalimpong",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kalimpong",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Thanjavur",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Thanjavur",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Thanjavur",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Thanjavur",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Thanjavur",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Bhubaneswar",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Bhubaneswar",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Bhubaneswar",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Bhubaneswar",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Bhubaneswar",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Aurangabad",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Aurangabad",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Aurangabad",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Aurangabad",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Aurangabad",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Jammu",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Jammu",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Jammu",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Jammu",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Jammu",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Dehradun",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Dehradun",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Dehradun",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Dehradun",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Dehradun",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Puri",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Puri",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Puri",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Puri",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Puri",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Cherrapunji",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Cherrapunji",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Cherrapunji",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Cherrapunji",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Cherrapunji",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Bikaner",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Bikaner",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Bikaner",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Bikaner",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Bikaner",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Shimoga (Shivamogga)",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Shimoga (Shivamogga)",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Shimoga (Shivamogga)",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Shimoga (Shivamogga)",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Shimoga (Shivamogga)",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Hogenakkal",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Hogenakkal",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Hogenakkal",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Hogenakkal",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Hogenakkal",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Gir National Park",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Gir National Park",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Gir National Park",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Gir National Park",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Gir National Park",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kasauli",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Kasauli",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Kasauli",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Kasauli",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Kasauli",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Chittorgarh",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Chittorgarh",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Chittorgarh",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Chittorgarh",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Chittorgarh",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Nahan",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Nahan",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Nahan",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Nahan",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Nahan",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Lavasa",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Lavasa",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Lavasa",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "700 - 500"
+  },
+  {
+    "City": "Lavasa",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Lavasa",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  },
+  {
+    "City": "Poovar",
+    "Accomadation_Type": "Hotel",
+    "Accomdation_Cost": "2000 -8000"
+  },
+  {
+    "City": "Poovar",
+    "Accomadation_Type": "GuestHouse",
+    "Accomdation_Cost": "1000 - 4000"
+  },
+  {
+    "City": "Poovar",
+    "Accomadation_Type": "Homestay",
+    "Accomdation_Cost": "800 - 3000"
+  },
+  {
+    "City": "Poovar",
+    "Accomadation_Type": "Luxury Camps",
+    "Accomdation_Cost": "1200 -5000"
+  },
+  {
+    "City": "Poovar",
+    "Accomadation_Type": "Boutique Hotel",
+    "Accomdation_Cost": "500 - 6000"
+  }
+]
