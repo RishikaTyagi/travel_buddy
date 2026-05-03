@@ -22,14 +22,58 @@
 
 body {
   font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, var(--bg-primary), var(--bg-secondary));
+  background: linear-gradient(-45deg, var(--bg-primary), var(--bg-secondary));
+  background-size: 400% 400%;
+  animation: gradientBG 18s ease infinite;
   background-attachment: fixed;
   color: var(--text-primary);
   margin: 0;
   padding: 0;
-  transition: all 0.3s ease;
+  transition: color 0.3s ease, background 0.3s ease;
   min-height: 100vh;
 }
+
+[data-theme="light"] body, body:not([data-theme="dark"]) {
+  /* Dynamic light theme based heavily on the original palette but keeps text readable */
+  background: linear-gradient(-45deg, #9FE7F5, #F7AD19, #9FE7F5, rgba(159,231,245,0.7));
+  background-size: 400% 400%;
+  animation: gradientBG 18s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* === SKELETON LOADERS === */
+.skeleton {
+  background: linear-gradient(90deg, rgba(100,100,100,0.15) 25%, rgba(150,150,150,0.25) 50%, rgba(100,100,100,0.15) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 8px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.skeleton-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.skeleton-line {
+  height: 14px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.skeleton-line.short { width: 60%; }
+.skeleton-line.long { width: 90%; }
 
 header {
   display: flex;
@@ -155,12 +199,32 @@ input:checked + .slider:before {
 
 .card {
   background: var(--card-bg);
-  backdrop-filter: blur(10px);
-  border-radius: 12px;
-  padding: 2rem;
-  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
   border: 1px solid var(--border-color);
   margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.03) 50%, rgba(255,255,255,0) 100%);
+  animation: shine 6s infinite;
+}
+
+@keyframes shine {
+  0% { left: -100%; }
+  20% { left: 200%; }
+  100% { left: 200%; }
 }
 
 /* Auth Pages */

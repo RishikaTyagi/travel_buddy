@@ -10,7 +10,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 28.6129,
+    "Longitude": 77.2295
   },
   {
     "State": "Delhi",
@@ -23,7 +25,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 28.5933,
+    "Longitude": 77.2507
   },
   {
     "State": "Delhi",
@@ -36,7 +40,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 28.6127,
+    "Longitude": 77.2773
   },
   {
     "State": "Delhi",
@@ -49,7 +55,9 @@
     "Weekly Off": "Monday",
     "Significance": "Environmental",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 28.5619,
+    "Longitude": 77.2506
   },
   {
     "State": "Delhi",
@@ -62,7 +70,9 @@
     "Weekly Off": "None",
     "Significance": "Scientific",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 28.6271,
+    "Longitude": 77.2167
   },
   {
     "State": "Delhi",
@@ -75,7 +85,9 @@
     "Weekly Off": "Sunday",
     "Significance": "Market",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 28.6562,
+    "Longitude": 77.2303
   },
   {
     "State": "Delhi",
@@ -88,7 +100,9 @@
     "Weekly Off": "Monday",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 28.5535,
+    "Longitude": 77.2588
   },
   {
     "State": "Delhi",
@@ -101,7 +115,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 28.6562,
+    "Longitude": 77.241
   },
   {
     "State": "Delhi",
@@ -114,7 +130,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 28.6253,
+    "Longitude": 77.225
   },
   {
     "State": "Delhi",
@@ -127,7 +145,9 @@
     "Weekly Off": "None",
     "Significance": "Botanical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 28.5926,
+    "Longitude": 77.2476
   },
   {
     "State": "Delhi",
@@ -140,7 +160,9 @@
     "Weekly Off": "None",
     "Significance": "Botanical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 28.5133,
+    "Longitude": 77.1967
   },
   {
     "State": "Delhi",
@@ -153,7 +175,9 @@
     "Weekly Off": "None",
     "Significance": "Botanical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.5931,
+    "Longitude": 77.2197
   },
   {
     "State": "Delhi",
@@ -166,7 +190,9 @@
     "Weekly Off": "Monday",
     "Significance": "Artistic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.6097,
+    "Longitude": 77.2344
   },
   {
     "State": "Delhi",
@@ -179,7 +205,9 @@
     "Weekly Off": "Friday",
     "Significance": "Environmental",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.6046,
+    "Longitude": 77.2458
   },
   {
     "State": "Delhi",
@@ -192,7 +220,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 28.5244,
+    "Longitude": 77.1855
   },
   {
     "State": "Delhi",
@@ -205,7 +235,9 @@
     "Weekly Off": "None",
     "Significance": "Scientific",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.6139,
+    "Longitude": 77.2455
   },
   {
     "State": "Maharastra",
@@ -218,7 +250,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 18.943,
+    "Longitude": 72.8238
   },
   {
     "State": "Maharastra",
@@ -231,7 +265,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.922,
+    "Longitude": 72.8347
   },
   {
     "State": "Maharastra",
@@ -244,7 +280,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.9267,
+    "Longitude": 72.8328
   },
   {
     "State": "Maharastra",
@@ -257,7 +295,9 @@
     "Weekly Off": "Monday",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 19.2147,
+    "Longitude": 72.9106
   },
   {
     "State": "Maharastra",
@@ -270,7 +310,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 19.0176,
+    "Longitude": 72.83
   },
   {
     "State": "Maharastra",
@@ -283,7 +325,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.9787,
+    "Longitude": 72.8086
   },
   {
     "State": "Maharastra",
@@ -296,7 +340,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.9827,
+    "Longitude": 72.8089
   },
   {
     "State": "Maharastra",
@@ -309,7 +355,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 18.9543,
+    "Longitude": 72.812
   },
   {
     "State": "Maharastra",
@@ -322,7 +370,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 19.2313,
+    "Longitude": 72.8055
   },
   {
     "State": "Maharastra",
@@ -335,7 +385,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.9633,
+    "Longitude": 72.9315
   },
   {
     "State": "Maharastra",
@@ -348,7 +400,9 @@
     "Weekly Off": "Monday",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.767,
+    "Longitude": 73.281
   },
   {
     "State": "Karnataka",
@@ -361,7 +415,9 @@
     "Weekly Off": "Monday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 12.9987,
+    "Longitude": 77.592
   },
   {
     "State": "Karnataka",
@@ -374,7 +430,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 12.9507,
+    "Longitude": 77.5848
   },
   {
     "State": "Karnataka",
@@ -387,7 +445,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 12.9763,
+    "Longitude": 77.5929
   },
   {
     "State": "Karnataka",
@@ -400,7 +460,9 @@
     "Weekly Off": "None",
     "Significance": "Architectural",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 12.9797,
+    "Longitude": 77.5907
   },
   {
     "State": "Karnataka",
@@ -413,7 +475,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 13.0099,
+    "Longitude": 77.5511
   },
   {
     "State": "Telangana",
@@ -426,7 +490,9 @@
     "Weekly Off": "Friday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 17.3616,
+    "Longitude": 78.4747
   },
   {
     "State": "Telangana",
@@ -439,7 +505,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 17.3833,
+    "Longitude": 78.4011
   },
   {
     "State": "Telangana",
@@ -452,7 +520,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 17.4239,
+    "Longitude": 78.4738
   },
   {
     "State": "Telangana",
@@ -465,7 +535,9 @@
     "Weekly Off": "None",
     "Significance": "Entertainment",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 17.2543,
+    "Longitude": 78.6808
   },
   {
     "State": "Telangana",
@@ -478,7 +550,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 17.3713,
+    "Longitude": 78.4804
   },
   {
     "State": "Telangana",
@@ -491,7 +565,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 17.395,
+    "Longitude": 78.3963
   },
   {
     "State": "Telangana",
@@ -504,7 +580,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 17.4062,
+    "Longitude": 78.4691
   },
   {
     "State": "Telangana",
@@ -517,7 +595,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 17.3578,
+    "Longitude": 78.4717
   },
   {
     "State": "Telangana",
@@ -530,7 +610,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 17.3507,
+    "Longitude": 78.4513
   },
   {
     "State": "Telangana",
@@ -543,7 +625,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 17.4098,
+    "Longitude": 78.4747
   },
   {
     "State": "West Bengal",
@@ -556,7 +640,9 @@
     "Weekly Off": "Monday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 22.5448,
+    "Longitude": 88.3426
   },
   {
     "State": "West Bengal",
@@ -569,7 +655,9 @@
     "Weekly Off": "None",
     "Significance": "Architectural",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Anytime"
+    "Best Time to visit": "Anytime",
+    "Latitude": 22.585,
+    "Longitude": 88.3468
   },
   {
     "State": "West Bengal",
@@ -582,7 +670,9 @@
     "Weekly Off": "Monday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 22.558,
+    "Longitude": 88.351
   },
   {
     "State": "West Bengal",
@@ -595,7 +685,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 22.6551,
+    "Longitude": 88.3573
   },
   {
     "State": "West Bengal",
@@ -608,7 +700,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 22.5222,
+    "Longitude": 88.3426
   },
   {
     "State": "West Bengal",
@@ -621,7 +715,9 @@
     "Weekly Off": "None",
     "Significance": "Sports",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 22.5646,
+    "Longitude": 88.3433
   },
   {
     "State": "West Bengal",
@@ -634,7 +730,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 22.5355,
+    "Longitude": 88.3315
   },
   {
     "State": "West Bengal",
@@ -647,7 +745,9 @@
     "Weekly Off": "None",
     "Significance": "Educational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 22.5405,
+    "Longitude": 88.3953
   },
   {
     "State": "West Bengal",
@@ -660,7 +760,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 22.632,
+    "Longitude": 88.3554
   },
   {
     "State": "West Bengal",
@@ -673,7 +775,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 22.5804,
+    "Longitude": 88.363
   },
   {
     "State": "Goa",
@@ -686,7 +790,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 15.5439,
+    "Longitude": 73.7553
   },
   {
     "State": "Goa",
@@ -699,7 +805,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 15.5009,
+    "Longitude": 73.9116
   },
   {
     "State": "Goa",
@@ -712,7 +820,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 15.4936,
+    "Longitude": 73.773
   },
   {
     "State": "Goa",
@@ -725,7 +835,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 15.3144,
+    "Longitude": 74.3143
   },
   {
     "State": "Goa",
@@ -738,7 +850,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 15.573,
+    "Longitude": 73.7407
   },
   {
     "State": "Goa",
@@ -751,7 +865,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 15.6089,
+    "Longitude": 73.7368
   },
   {
     "State": "Goa",
@@ -764,7 +880,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 15.5036,
+    "Longitude": 73.912
   },
   {
     "State": "Goa",
@@ -777,7 +895,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 15.5553,
+    "Longitude": 73.7517
   },
   {
     "State": "Goa",
@@ -790,7 +910,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 15.6868,
+    "Longitude": 73.7045
   },
   {
     "State": "Goa",
@@ -803,7 +925,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 15.0096,
+    "Longitude": 74.0232
   },
   {
     "State": "Goa",
@@ -816,7 +940,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 15.2797,
+    "Longitude": 73.9228
   },
   {
     "State": "Goa",
@@ -829,7 +955,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 15.4846,
+    "Longitude": 73.807
   },
   {
     "State": "Goa",
@@ -842,7 +970,9 @@
     "Weekly Off": "None",
     "Significance": "Scenic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 15.492,
+    "Longitude": 73.7735
   },
   {
     "State": "Goa",
@@ -855,7 +985,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 15.4966,
+    "Longitude": 73.8697
   },
   {
     "State": "Gujarat",
@@ -868,7 +1000,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 23.0605,
+    "Longitude": 72.58
   },
   {
     "State": "Gujarat",
@@ -881,7 +1015,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 22.2442,
+    "Longitude": 68.9685
   },
   {
     "State": "Gujarat",
@@ -894,7 +1030,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 21.124,
+    "Longitude": 70.824
   },
   {
     "State": "Gujarat",
@@ -907,7 +1045,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 23.7337,
+    "Longitude": 69.8597
   },
   {
     "State": "Gujarat",
@@ -920,7 +1060,9 @@
     "Weekly Off": "Monday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 22.2916,
+    "Longitude": 73.1943
   },
   {
     "State": "Gujarat",
@@ -933,7 +1075,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 20.888,
+    "Longitude": 70.4012
   },
   {
     "State": "Gujarat",
@@ -946,7 +1090,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 23.857,
+    "Longitude": 69.305
   },
   {
     "State": "Gujarat",
@@ -959,7 +1105,9 @@
     "Weekly Off": "Monday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 21.838,
+    "Longitude": 73.7191
   },
   {
     "State": "Gujarat",
@@ -972,7 +1120,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 23.2156,
+    "Longitude": 72.6369
   },
   {
     "State": "Gujarat",
@@ -985,7 +1135,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 23.0175,
+    "Longitude": 72.5714
   },
   {
     "State": "Gujarat",
@@ -998,7 +1150,9 @@
     "Weekly Off": "None",
     "Significance": "Food",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Night"
+    "Best Time to visit": "Night",
+    "Latitude": 23.023,
+    "Longitude": 72.5855
   },
   {
     "State": "Gujarat",
@@ -1011,7 +1165,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 22.9908,
+    "Longitude": 72.6037
   },
   {
     "State": "Gujarat",
@@ -1024,7 +1180,9 @@
     "Weekly Off": "Monday",
     "Significance": "Educational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 23.08,
+    "Longitude": 72.493
   },
   {
     "State": "Rajasthan",
@@ -1037,7 +1195,9 @@
     "Weekly Off": "None",
     "Significance": "Architectural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 26.9239,
+    "Longitude": 75.8267
   },
   {
     "State": "Rajasthan",
@@ -1050,7 +1210,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 24.576,
+    "Longitude": 73.6837
   },
   {
     "State": "Rajasthan",
@@ -1063,7 +1225,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.9124,
+    "Longitude": 70.912
   },
   {
     "State": "Rajasthan",
@@ -1076,7 +1240,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.0173,
+    "Longitude": 76.5026
   },
   {
     "State": "Rajasthan",
@@ -1089,7 +1255,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.4897,
+    "Longitude": 74.5511
   },
   {
     "State": "Rajasthan",
@@ -1102,7 +1270,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.4499,
+    "Longitude": 74.6399
   },
   {
     "State": "Rajasthan",
@@ -1115,7 +1285,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.2986,
+    "Longitude": 73.0182
   },
   {
     "State": "Rajasthan",
@@ -1128,7 +1300,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 24.8876,
+    "Longitude": 74.645
   },
   {
     "State": "Rajasthan",
@@ -1141,7 +1315,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 24.5925,
+    "Longitude": 72.7156
   },
   {
     "State": "Rajasthan",
@@ -1154,7 +1330,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.0229,
+    "Longitude": 73.3119
   },
   {
     "State": "Rajasthan",
@@ -1167,7 +1345,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.9855,
+    "Longitude": 75.8513
   },
   {
     "State": "Rajasthan",
@@ -1180,7 +1360,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.985,
+    "Longitude": 75.8486
   },
   {
     "State": "Rajasthan",
@@ -1193,7 +1375,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 24.571,
+    "Longitude": 73.68
   },
   {
     "State": "Punjab",
@@ -1206,7 +1390,9 @@
     "Weekly Off": "None",
     "Significance": "Spiritual",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 31.62,
+    "Longitude": 74.8765
   },
   {
     "State": "Punjab",
@@ -1219,7 +1405,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 31.6206,
+    "Longitude": 74.88
   },
   {
     "State": "Punjab",
@@ -1232,7 +1420,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 31.6045,
+    "Longitude": 74.572
   },
   {
     "State": "Punjab",
@@ -1245,7 +1435,9 @@
     "Weekly Off": "None",
     "Significance": "Artistic",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 30.752,
+    "Longitude": 76.8101
   },
   {
     "State": "Kerala",
@@ -1258,7 +1450,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 9.4981,
+    "Longitude": 76.3388
   },
   {
     "State": "Kerala",
@@ -1271,7 +1465,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 10.0889,
+    "Longitude": 77.0595
   },
   {
     "State": "Kerala",
@@ -1284,7 +1480,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 9.9667,
+    "Longitude": 76.2425
   },
   {
     "State": "Kerala",
@@ -1297,7 +1495,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 8.4828,
+    "Longitude": 76.9434
   },
   {
     "State": "Kerala",
@@ -1310,7 +1510,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 11.2588,
+    "Longitude": 75.7804
   },
   {
     "State": "Kerala",
@@ -1323,7 +1525,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 11.6854,
+    "Longitude": 76.132
   },
   {
     "State": "Kerala",
@@ -1336,7 +1540,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 9.462,
+    "Longitude": 77.2363
   },
   {
     "State": "Kerala",
@@ -1349,7 +1555,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 9.6175,
+    "Longitude": 76.43
   },
   {
     "State": "Kerala",
@@ -1362,7 +1570,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 8.7379,
+    "Longitude": 76.7164
   },
   {
     "State": "Kerala",
@@ -1375,7 +1585,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 12.3964,
+    "Longitude": 75.0345
   },
   {
     "State": "Kerala",
@@ -1388,7 +1600,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 8.4,
+    "Longitude": 76.9784
   },
   {
     "State": "Kerala",
@@ -1401,7 +1615,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 11.8678,
+    "Longitude": 75.355
   },
   {
     "State": "Kerala",
@@ -1414,7 +1630,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 10.535,
+    "Longitude": 76.692
   },
   {
     "State": "Kerala",
@@ -1427,7 +1645,9 @@
     "Weekly Off": "Monday",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 9.9312,
+    "Longitude": 76.2673
   },
   {
     "State": "Kerala",
@@ -1440,7 +1660,9 @@
     "Weekly Off": "None",
     "Significance": "Entertainment",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 10.0086,
+    "Longitude": 76.401
   },
   {
     "State": "Karnataka",
@@ -1453,7 +1675,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 12.3051,
+    "Longitude": 76.6551
   },
   {
     "State": "Karnataka",
@@ -1466,7 +1690,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 15.335,
+    "Longitude": 76.46
   },
   {
     "State": "Karnataka",
@@ -1479,7 +1705,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 12.456,
+    "Longitude": 75.739
   },
   {
     "State": "Karnataka",
@@ -1492,7 +1720,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 14.5195,
+    "Longitude": 74.318
   },
   {
     "State": "Karnataka",
@@ -1505,7 +1735,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 13.3902,
+    "Longitude": 75.7219
   },
   {
     "State": "Karnataka",
@@ -1518,7 +1750,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 15.915,
+    "Longitude": 75.6768
   },
   {
     "State": "Karnataka",
@@ -1531,7 +1765,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 14.2294,
+    "Longitude": 74.809
   },
   {
     "State": "Karnataka",
@@ -1544,7 +1780,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 12.997,
+    "Longitude": 74.7922
   },
   {
     "State": "Karnataka",
@@ -1557,7 +1795,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 14.0943,
+    "Longitude": 74.4845
   },
   {
     "State": "Karnataka",
@@ -1570,7 +1810,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 16.8302,
+    "Longitude": 75.735
   },
   {
     "State": "Karnataka",
@@ -1583,7 +1825,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 11.665,
+    "Longitude": 76.628
   },
   {
     "State": "Karnataka",
@@ -1596,7 +1840,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 13.213,
+    "Longitude": 75.994
   },
   {
     "State": "Maharastra",
@@ -1609,7 +1855,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.5196,
+    "Longitude": 73.8553
   },
   {
     "State": "Maharastra",
@@ -1622,7 +1870,9 @@
     "Weekly Off": "Monday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 20.5519,
+    "Longitude": 75.7033
   },
   {
     "State": "Maharastra",
@@ -1635,7 +1885,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 20.011,
+    "Longitude": 73.787
   },
   {
     "State": "Maharastra",
@@ -1648,7 +1900,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 19.7645,
+    "Longitude": 74.4774
   },
   {
     "State": "Maharastra",
@@ -1661,7 +1915,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 18.6414,
+    "Longitude": 72.8722
   },
   {
     "State": "Maharastra",
@@ -1674,7 +1930,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 17.1448,
+    "Longitude": 73.273
   },
   {
     "State": "Maharastra",
@@ -1687,7 +1945,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 21.129,
+    "Longitude": 79.072
   },
   {
     "State": "Maharastra",
@@ -1700,7 +1960,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 16.6944,
+    "Longitude": 74.2229
   },
   {
     "State": "Maharastra",
@@ -1713,7 +1975,9 @@
     "Weekly Off": "Yes",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 18.7827,
+    "Longitude": 73.4713
   },
   {
     "State": "Maharashtra",
@@ -1726,7 +1990,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 16.0336,
+    "Longitude": 73.4668
   },
   {
     "State": "Maharashtra",
@@ -1739,7 +2005,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 17.72,
+    "Longitude": 73.822
   },
   {
     "State": "Maharashtra",
@@ -1752,7 +2020,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 18.9886,
+    "Longitude": 73.2719
   },
   {
     "State": "Maharashtra",
@@ -1765,7 +2035,9 @@
     "Weekly Off": "Tuesday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 20.0268,
+    "Longitude": 75.179
   },
   {
     "State": "Madhya Pradesh",
@@ -1778,7 +2050,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 24.8318,
+    "Longitude": 79.9199
   },
   {
     "State": "Madhya Pradesh",
@@ -1791,7 +2065,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 23.4793,
+    "Longitude": 77.739
   },
   {
     "State": "Madhya Pradesh",
@@ -1804,7 +2080,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 22.7177,
+    "Longitude": 75.8553
   },
   {
     "State": "Madhya Pradesh",
@@ -1817,7 +2095,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 26.2295,
+    "Longitude": 78.1734
   },
   {
     "State": "Madhya Pradesh",
@@ -1830,7 +2110,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 23.1828,
+    "Longitude": 75.768
   },
   {
     "State": "Madhya Pradesh",
@@ -1843,7 +2125,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 23.127,
+    "Longitude": 79.804
   },
   {
     "State": "Madhya Pradesh",
@@ -1856,7 +2140,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 22.4672,
+    "Longitude": 78.4335
   },
   {
     "State": "Madhya Pradesh",
@@ -1869,7 +2155,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 22.3345,
+    "Longitude": 80.6115
   },
   {
     "State": "Madhya Pradesh",
@@ -1882,7 +2170,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 23.6833,
+    "Longitude": 81
   },
   {
     "State": "Madhya Pradesh",
@@ -1895,7 +2185,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 25.3513,
+    "Longitude": 78.6403
   },
   {
     "State": "Madhya Pradesh",
@@ -1908,7 +2200,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 22.3663,
+    "Longitude": 75.395
   },
   {
     "State": "Madhya Pradesh",
@@ -1921,7 +2215,9 @@
     "Weekly Off": "None",
     "Significance": "Archaeological",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 22.9395,
+    "Longitude": 77.6127
   },
   {
     "State": "Madhya Pradesh",
@@ -1934,7 +2230,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 22.6745,
+    "Longitude": 81.757
   },
   {
     "State": "Madhya Pradesh",
@@ -1947,7 +2245,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 19.204,
+    "Longitude": 81.698
   },
   {
     "State": "Himachal Pradesh",
@@ -1960,7 +2260,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 31.1048,
+    "Longitude": 77.1734
   },
   {
     "State": "Himachal Pradesh",
@@ -1973,7 +2275,9 @@
     "Weekly Off": "None",
     "Significance": "Adventure",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 32.3167,
+    "Longitude": 77.157
   },
   {
     "State": "Himachal Pradesh",
@@ -1986,7 +2290,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 32.2426,
+    "Longitude": 76.3219
   },
   {
     "State": "Himachal Pradesh",
@@ -1999,7 +2305,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 32.5535,
+    "Longitude": 76.063
   },
   {
     "State": "Himachal Pradesh",
@@ -2012,7 +2320,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 32.316,
+    "Longitude": 78.018
   },
   {
     "State": "Himachal Pradesh",
@@ -2025,7 +2335,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 31.73,
+    "Longitude": 77.4
   },
   {
     "State": "Himachal Pradesh",
@@ -2038,7 +2350,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 32.442,
+    "Longitude": 76.122
   },
   {
     "State": "Himachal Pradesh",
@@ -2051,7 +2365,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 31.438,
+    "Longitude": 78.27
   },
   {
     "State": "Himachal Pradesh",
@@ -2064,7 +2380,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 32.0998,
+    "Longitude": 76.2691
   },
   {
     "State": "Himachal Pradesh",
@@ -2077,7 +2395,9 @@
     "Weekly Off": "None",
     "Significance": "Agricultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 32.1107,
+    "Longitude": 76.536
   },
   {
     "State": "Himachal Pradesh",
@@ -2090,7 +2410,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 31.752,
+    "Longitude": 77.106
   },
   {
     "State": "Himachal Pradesh",
@@ -2103,7 +2425,9 @@
     "Weekly Off": "None",
     "Significance": "Adventure",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 32.041,
+    "Longitude": 76.722
   },
   {
     "State": "Himachal Pradesh",
@@ -2116,7 +2440,9 @@
     "Weekly Off": "None",
     "Significance": "Adventure",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 32.258,
+    "Longitude": 76.351
   },
   {
     "State": "Himachal Pradesh",
@@ -2129,7 +2455,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 32.0273,
+    "Longitude": 77.349
   },
   {
     "State": "Himachal Pradesh",
@@ -2142,7 +2470,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 31.254,
+    "Longitude": 77.452
   },
   {
     "State": "Himachal Pradesh",
@@ -2155,7 +2485,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 31.872,
+    "Longitude": 77.249
   },
   {
     "State": "Himachal Pradesh",
@@ -2168,7 +2500,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 31.58,
+    "Longitude": 77.35
   },
   {
     "State": "Himachal Pradesh",
@@ -2181,7 +2515,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 31.0978,
+    "Longitude": 77.267
   },
   {
     "State": "Uttarakhand",
@@ -2194,7 +2530,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 29.3919,
+    "Longitude": 79.4542
   },
   {
     "State": "Uttarakhand",
@@ -2207,7 +2545,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 30.131,
+    "Longitude": 78.324
   },
   {
     "State": "Uttarakhand",
@@ -2220,7 +2560,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 29.9457,
+    "Longitude": 78.1642
   },
   {
     "State": "Uttarakhand",
@@ -2233,7 +2575,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 30.376,
+    "Longitude": 78.0671
   },
   {
     "State": "Uttarakhand",
@@ -2246,7 +2590,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 30.4895,
+    "Longitude": 78.0048
   },
   {
     "State": "Uttarakhand",
@@ -2259,7 +2605,9 @@
     "Weekly Off": "None",
     "Significance": "Adventure",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 30.528,
+    "Longitude": 79.565
   },
   {
     "State": "Uttarakhand",
@@ -2272,7 +2620,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 30.744,
+    "Longitude": 79.493
   },
   {
     "State": "Uttarakhand",
@@ -2285,7 +2635,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 29.689,
+    "Longitude": 79.705
   },
   {
     "State": "Uttarakhand",
@@ -2298,7 +2650,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 29.643,
+    "Longitude": 79.432
   },
   {
     "State": "Uttarakhand",
@@ -2311,7 +2665,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 29.53,
+    "Longitude": 78.7747
   },
   {
     "State": "Uttarakhand",
@@ -2324,7 +2680,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 30.994,
+    "Longitude": 78.9398
   },
   {
     "State": "Uttarakhand",
@@ -2337,7 +2695,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 30.4894,
+    "Longitude": 79.2153
   },
   {
     "State": "Uttarakhand",
@@ -2350,7 +2710,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 30.726,
+    "Longitude": 79.605
   },
   {
     "State": "Uttar Pradesh",
@@ -2363,7 +2725,9 @@
     "Weekly Off": "Friday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 27.1751,
+    "Longitude": 78.0421
   },
   {
     "State": "Uttar Pradesh",
@@ -2376,7 +2740,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 25.3109,
+    "Longitude": 83.0107
   },
   {
     "State": "Uttar Pradesh",
@@ -2389,7 +2755,9 @@
     "Weekly Off": "Monday",
     "Significance": "Historical",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.8695,
+    "Longitude": 80.9126
   },
   {
     "State": "Uttar Pradesh",
@@ -2402,7 +2770,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.5035,
+    "Longitude": 77.6737
   },
   {
     "State": "Uttar Pradesh",
@@ -2415,7 +2785,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.7956,
+    "Longitude": 82.194
   },
   {
     "State": "Uttar Pradesh",
@@ -2428,7 +2800,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.5768,
+    "Longitude": 77.7006
   },
   {
     "State": "Uttar Pradesh",
@@ -2441,7 +2815,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 25.4319,
+    "Longitude": 81.8858
   },
   {
     "State": "Uttar Pradesh",
@@ -2454,7 +2830,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 25.4484,
+    "Longitude": 78.5685
   },
   {
     "State": "Uttar Pradesh",
@@ -2467,7 +2845,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 25.381,
+    "Longitude": 83.021
   },
   {
     "State": "Uttar Pradesh",
@@ -2480,7 +2860,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 27.0937,
+    "Longitude": 77.6617
   },
   {
     "State": "Uttar Pradesh",
@@ -2493,7 +2875,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.5614,
+    "Longitude": 77.309
   },
   {
     "State": "Uttar Pradesh",
@@ -2506,7 +2890,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 27.8974,
+    "Longitude": 78.088
   },
   {
     "State": "Uttar Pradesh",
@@ -2519,7 +2905,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.9845,
+    "Longitude": 77.7064
   },
   {
     "State": "Uttar Pradesh",
@@ -2532,7 +2920,9 @@
     "Weekly Off": "Monday",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.476,
+    "Longitude": 80.346
   },
   {
     "State": "Jammu and Kashmir",
@@ -2545,7 +2935,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 34.12,
+    "Longitude": 74.8723
   },
   {
     "State": "Ladakh",
@@ -2558,7 +2950,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 33.725,
+    "Longitude": 78.88
   },
   {
     "State": "Jammu and Kashmir",
@@ -2571,7 +2965,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 34.0923,
+    "Longitude": 75.326
   },
   {
     "State": "Jammu and Kashmir",
@@ -2584,7 +2980,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 33.03,
+    "Longitude": 74.949
   },
   {
     "State": "Jammu and Kashmir",
@@ -2597,7 +2995,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 33.084,
+    "Longitude": 75.328
   },
   {
     "State": "Jammu and Kashmir",
@@ -2610,7 +3010,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 34.213,
+    "Longitude": 75.502
   },
   {
     "State": "Ladakh",
@@ -2623,7 +3025,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 34.056,
+    "Longitude": 77.667
   },
   {
     "State": "Ladakh",
@@ -2636,7 +3040,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 34.594,
+    "Longitude": 77.573
   },
   {
     "State": "Ladakh",
@@ -2649,7 +3055,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 34.373,
+    "Longitude": 75.567
   },
   {
     "State": "Ladakh",
@@ -2662,7 +3070,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 34.569,
+    "Longitude": 77.549
   },
   {
     "State": "Jammu and Kashmir",
@@ -2675,7 +3085,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 33.34,
+    "Longitude": 76.2
   },
   {
     "State": "Ladakh",
@@ -2688,7 +3100,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 33.75,
+    "Longitude": 77.5
   },
   {
     "State": "Ladakh",
@@ -2701,7 +3115,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 34.45,
+    "Longitude": 75.75
   },
   {
     "State": "Ladakh",
@@ -2714,7 +3130,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 34.172,
+    "Longitude": 77.574
   },
   {
     "State": "Ladakh",
@@ -2727,7 +3145,9 @@
     "Weekly Off": "None",
     "Significance": "Adventure",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 34.278,
+    "Longitude": 77.605
   },
   {
     "State": "Ladakh",
@@ -2740,7 +3160,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 34.056,
+    "Longitude": 77.667
   },
   {
     "State": "Uttar Pradesh",
@@ -2753,7 +3175,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Evening"
+    "Best Time to visit": "Evening",
+    "Latitude": 27.58,
+    "Longitude": 77.7
   },
   {
     "State": "Uttar Pradesh",
@@ -2766,7 +3190,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 21.6417,
+    "Longitude": 69.6293
   },
   {
     "State": "Uttar Pradesh",
@@ -2779,7 +3205,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 27.711,
+    "Longitude": 77.386
   },
   {
     "State": "Uttar Pradesh",
@@ -2792,7 +3220,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 27.649,
+    "Longitude": 77.378
   },
   {
     "State": "West Bengal",
@@ -2805,7 +3235,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.996,
+    "Longitude": 88.2627
   },
   {
     "State": "West Bengal",
@@ -2818,7 +3250,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.686,
+    "Longitude": 89.308
   },
   {
     "State": "West Bengal",
@@ -2831,7 +3265,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 21.9497,
+    "Longitude": 89.1833
   },
   {
     "State": "West Bengal",
@@ -2844,7 +3280,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 21.626,
+    "Longitude": 87.507
   },
   {
     "State": "West Bengal",
@@ -2857,7 +3295,9 @@
     "Weekly Off": "Friday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 24.183,
+    "Longitude": 88.271
   },
   {
     "State": "West Bengal",
@@ -2870,7 +3310,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 23.68,
+    "Longitude": 87.73
   },
   {
     "State": "West Bengal",
@@ -2883,7 +3325,9 @@
     "Weekly Off": "None",
     "Significance": "Architectural",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 22.903,
+    "Longitude": 88.398
   },
   {
     "State": "West Bengal",
@@ -2896,7 +3340,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.727,
+    "Longitude": 88.774
   },
   {
     "State": "West Bengal",
@@ -2909,7 +3355,9 @@
     "Weekly Off": "Friday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.322,
+    "Longitude": 89.445
   },
   {
     "State": "West Bengal",
@@ -2922,7 +3370,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 23.253,
+    "Longitude": 86.086
   },
   {
     "State": "Odisha",
@@ -2935,7 +3385,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 19.804,
+    "Longitude": 85.817
   },
   {
     "State": "Odisha",
@@ -2948,7 +3400,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 19.8876,
+    "Longitude": 86.0945
   },
   {
     "State": "Odisha",
@@ -2961,7 +3415,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 20.2376,
+    "Longitude": 85.833
   },
   {
     "State": "Odisha",
@@ -2974,7 +3430,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 21.833,
+    "Longitude": 85.2
   },
   {
     "State": "Odisha",
@@ -2987,7 +3445,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 20.4625,
+    "Longitude": 85.8828
   },
   {
     "State": "Odisha",
@@ -3000,7 +3460,9 @@
     "Weekly Off": "None",
     "Significance": "Engineering Marvel",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 21.516,
+    "Longitude": 83.872
   },
   {
     "State": "Odisha",
@@ -3013,7 +3475,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 19.845,
+    "Longitude": 85.478
   },
   {
     "State": "Odisha",
@@ -3026,7 +3490,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 19.491,
+    "Longitude": 84.883
   },
   {
     "State": "Odisha",
@@ -3039,7 +3505,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 21.628,
+    "Longitude": 85.584
   },
   {
     "State": "Odisha",
@@ -3052,7 +3520,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 21.466,
+    "Longitude": 87.013
   },
   {
     "State": "Odisha",
@@ -3065,7 +3535,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 21.61,
+    "Longitude": 85.58
   },
   {
     "State": "Tamil Nadu",
@@ -3078,7 +3550,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 13.05,
+    "Longitude": 80.2824
   },
   {
     "State": "Tamil Nadu",
@@ -3091,7 +3565,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 9.9195,
+    "Longitude": 78.1193
   },
   {
     "State": "Tamil Nadu",
@@ -3104,7 +3580,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 9.2881,
+    "Longitude": 79.3174
   },
   {
     "State": "Tamil Nadu",
@@ -3117,7 +3595,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 8.0783,
+    "Longitude": 77.55
   },
   {
     "State": "Tamil Nadu",
@@ -3130,7 +3610,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 11.4064,
+    "Longitude": 76.6932
   },
   {
     "State": "Tamil Nadu",
@@ -3143,7 +3625,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 11.048,
+    "Longitude": 76.811
   },
   {
     "State": "Tamil Nadu",
@@ -3156,7 +3640,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 10.239,
+    "Longitude": 77.489
   },
   {
     "State": "Tamil Nadu",
@@ -3169,7 +3655,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 10.7828,
+    "Longitude": 79.1318
   },
   {
     "State": "Tamil Nadu",
@@ -3182,7 +3670,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 12.6208,
+    "Longitude": 80.1945
   },
   {
     "State": "Tamil Nadu",
@@ -3195,7 +3685,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 11.7794,
+    "Longitude": 78.209
   },
   {
     "State": "Tamil Nadu",
@@ -3208,7 +3700,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 8.7288,
+    "Longitude": 77.708
   },
   {
     "State": "Tamil Nadu",
@@ -3221,7 +3715,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 11.3996,
+    "Longitude": 79.6936
   },
   {
     "State": "Andhra Pradesh",
@@ -3234,7 +3730,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 16.515,
+    "Longitude": 80.613
   },
   {
     "State": "Andhra Pradesh",
@@ -3247,7 +3745,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 17.7833,
+    "Longitude": 83.385
   },
   {
     "State": "Andhra Pradesh",
@@ -3260,7 +3760,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 16.072,
+    "Longitude": 78.868
   },
   {
     "State": "Andhra Pradesh",
@@ -3273,7 +3775,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 17.589,
+    "Longitude": 81.781
   },
   {
     "State": "Andhra Pradesh",
@@ -3286,7 +3790,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 13.8,
+    "Longitude": 77.606
   },
   {
     "State": "Andhra Pradesh",
@@ -3299,7 +3805,9 @@
     "Weekly Off": "None",
     "Significance": "Natural Wonder",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 15.107,
+    "Longitude": 78.106
   },
   {
     "State": "Andhra Pradesh",
@@ -3312,7 +3820,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 16.573,
+    "Longitude": 80.357
   },
   {
     "State": "Andhra Pradesh",
@@ -3325,7 +3835,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 16.306,
+    "Longitude": 80.437
   },
   {
     "State": "Andhra Pradesh",
@@ -3338,7 +3850,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 14.816,
+    "Longitude": 78.283
   },
   {
     "State": "Andhra Pradesh",
@@ -3351,7 +3865,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 14.166,
+    "Longitude": 77.809
   },
   {
     "State": "Andhra Pradesh",
@@ -3364,7 +3880,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 17.766,
+    "Longitude": 83.25
   },
   {
     "State": "Andhra Pradesh",
@@ -3377,7 +3895,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 17.749,
+    "Longitude": 83.342
   },
   {
     "State": "Andhra Pradesh",
@@ -3390,7 +3910,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.327,
+    "Longitude": 82.88
   },
   {
     "State": "Andhra Pradesh",
@@ -3403,7 +3925,9 @@
     "Weekly Off": "None",
     "Significance": "Natural Wonder",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 18.28,
+    "Longitude": 83.04
   },
   {
     "State": "Andhra Pradesh",
@@ -3416,7 +3940,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 17.8,
+    "Longitude": 82.5
   },
   {
     "State": "Andhra Pradesh",
@@ -3429,7 +3955,9 @@
     "Weekly Off": "Monday",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 13.801,
+    "Longitude": 79.216
   },
   {
     "State": "Andhra Pradesh",
@@ -3442,7 +3970,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 13.65,
+    "Longitude": 78.4
   },
   {
     "State": "Andhra Pradesh",
@@ -3455,7 +3985,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 15.314,
+    "Longitude": 78.234
   },
   {
     "State": "Sikkim",
@@ -3468,7 +4000,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 15.133,
+    "Longitude": 78.722
   },
   {
     "State": "Sikkim",
@@ -3481,7 +4015,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 18.4575,
+    "Longitude": 73.85
   },
   {
     "State": "Sikkim",
@@ -3494,7 +4030,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.3663,
+    "Longitude": 73.755
   },
   {
     "State": "Sikkim",
@@ -3507,7 +4045,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 18.828,
+    "Longitude": 73.403
   },
   {
     "State": "Sikkim",
@@ -3520,7 +4060,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.276,
+    "Longitude": 73.622
   },
   {
     "State": "Sikkim",
@@ -3533,7 +4075,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 18.2767,
+    "Longitude": 73.975
   },
   {
     "State": "Sikkim",
@@ -3546,7 +4090,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 16.81,
+    "Longitude": 74.11
   },
   {
     "State": "Assam",
@@ -3559,7 +4105,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 16.033,
+    "Longitude": 73.467
   },
   {
     "State": "Assam",
@@ -3572,7 +4120,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 19.071,
+    "Longitude": 73.536
   },
   {
     "State": "Assam",
@@ -3585,7 +4135,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 19.94,
+    "Longitude": 73.53
   },
   {
     "State": "Assam",
@@ -3598,7 +4150,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 17.99,
+    "Longitude": 73.02
   },
   {
     "State": "Assam",
@@ -3611,7 +4165,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 18.17,
+    "Longitude": 72.99
   },
   {
     "State": "Assam",
@@ -3624,7 +4180,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 17.95,
+    "Longitude": 73.05
   },
   {
     "State": "Assam",
@@ -3637,7 +4195,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 16.9,
+    "Longitude": 73.31
   },
   {
     "State": "Assam",
@@ -3650,7 +4210,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.63,
+    "Longitude": 93.83
   },
   {
     "State": "Arunachal Pradesh",
@@ -3663,7 +4225,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 27.586,
+    "Longitude": 91.865
   },
   {
     "State": "Tripura",
@@ -3676,7 +4240,9 @@
     "Weekly Off": "Monday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.501,
+    "Longitude": 92.103
   },
   {
     "State": "Tripura",
@@ -3689,7 +4255,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 27.72,
+    "Longitude": 91.85
   },
   {
     "State": "Tripura",
@@ -3702,7 +4270,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 27.52,
+    "Longitude": 96.4
   },
   {
     "State": "Chhattisgarh",
@@ -3715,7 +4285,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 27.35,
+    "Longitude": 92.25
   },
   {
     "State": "Puducherry",
@@ -3728,7 +4300,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 28.15,
+    "Longitude": 95.85
   },
   {
     "State": "Puducherry",
@@ -3741,7 +4315,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.916,
+    "Longitude": 96.166
   },
   {
     "State": "Puducherry",
@@ -3754,7 +4330,9 @@
     "Weekly Off": "None",
     "Significance": "Recreational",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 28.066,
+    "Longitude": 95.33
   },
   {
     "State": "Andaman and Nicobar Islands",
@@ -3767,7 +4345,9 @@
     "Weekly Off": "Monday",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 27.084,
+    "Longitude": 93.605
   },
   {
     "State": "Andaman and Nicobar Islands",
@@ -3780,7 +4360,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 26.5775,
+    "Longitude": 93.1711
   },
   {
     "State": "Andaman and Nicobar Islands",
@@ -3793,7 +4375,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 26.1665,
+    "Longitude": 91.705
   },
   {
     "State": "Andaman and Nicobar Islands",
@@ -3806,7 +4390,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 26.951,
+    "Longitude": 94.213
   },
   {
     "State": "Daman and Diu",
@@ -3819,7 +4405,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 26.659,
+    "Longitude": 91.001
   },
   {
     "State": "Daman and Diu",
@@ -3832,7 +4420,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 26.2006,
+    "Longitude": 91.75
   },
   {
     "State": "Jharkhand",
@@ -3845,7 +4435,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.982,
+    "Longitude": 94.636
   },
   {
     "State": "Jharkhand",
@@ -3858,7 +4450,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 25.17,
+    "Longitude": 93.02
   },
   {
     "State": "Bihar",
@@ -3871,7 +4465,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.6,
+    "Longitude": 95.35
   },
   {
     "State": "Bihar",
@@ -3884,7 +4480,9 @@
     "Weekly Off": "None",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.183,
+    "Longitude": 91.745
   },
   {
     "State": "Bihar",
@@ -3897,7 +4495,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.26,
+    "Longitude": 92.02
   },
   {
     "State": "Bihar",
@@ -3910,7 +4510,9 @@
     "Weekly Off": "None",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.374,
+    "Longitude": 88.764
   },
   {
     "State": "Haryana",
@@ -3923,7 +4525,9 @@
     "Weekly Off": "Monday",
     "Significance": "Entertainment",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 27.386,
+    "Longitude": 88.83
   },
   {
     "State": "Haryana",
@@ -3936,7 +4540,9 @@
     "Weekly Off": "None",
     "Significance": "Shopping",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 27.3,
+    "Longitude": 88.6
   },
   {
     "State": "Haryana",
@@ -3949,7 +4555,9 @@
     "Weekly Off": "None",
     "Significance": "Entertainment",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 27.8,
+    "Longitude": 88.7
   },
   {
     "State": "Delhi",
@@ -3962,7 +4570,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.02,
+    "Longitude": 88.71
   },
   {
     "State": "Uttarakhand",
@@ -3975,7 +4585,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.3,
+    "Longitude": 88.2
   },
   {
     "State": "Uttar Pradesh",
@@ -3988,7 +4600,9 @@
     "Weekly Off": "None",
     "Significance": "Shopping",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.3,
+    "Longitude": 88.35
   },
   {
     "State": "Uttar Pradesh",
@@ -4001,7 +4615,9 @@
     "Weekly Off": "None",
     "Significance": "Shopping",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.17,
+    "Longitude": 88.35
   },
   {
     "State": "Karnataka",
@@ -4014,7 +4630,9 @@
     "Weekly Off": "None",
     "Significance": "Entertainment",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.29,
+    "Longitude": 88.78
   },
   {
     "State": "Odisha",
@@ -4027,7 +4645,9 @@
     "Weekly Off": "Monday",
     "Significance": "Wildlife",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 27.37,
+    "Longitude": 88.2
   },
   {
     "State": "Karnataka",
@@ -4040,7 +4660,9 @@
     "Weekly Off": "None",
     "Significance": "Shopping",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.586,
+    "Longitude": 91.865
   },
   {
     "State": "Telangana",
@@ -4053,7 +4675,9 @@
     "Weekly Off": "None",
     "Significance": "Shopping",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.25,
+    "Longitude": 92.4
   },
   {
     "State": "Delhi",
@@ -4066,7 +4690,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.6,
+    "Longitude": 94.1
   },
   {
     "State": "Tamil Nadu",
@@ -4079,7 +4705,9 @@
     "Weekly Off": "None",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.98,
+    "Longitude": 94.22
   },
   {
     "State": "Uttar Pradesh",
@@ -4092,7 +4720,9 @@
     "Weekly Off": "Sunday",
     "Significance": "Sports",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.18,
+    "Longitude": 94.8
   },
   {
     "State": "Uttar Pradesh",
@@ -4105,7 +4735,9 @@
     "Weekly Off": "None",
     "Significance": "Shopping",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.65,
+    "Longitude": 95.05
   },
   {
     "State": "Kerala",
@@ -4118,7 +4750,9 @@
     "Weekly Off": "None",
     "Significance": "Shopping",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 28.8,
+    "Longitude": 95.9
   },
   {
     "State": "Delhi",
@@ -4131,7 +4765,9 @@
     "Weekly Off": "Monday",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 27.05,
+    "Longitude": 92.8
   },
   {
     "State": "Meghalaya",
@@ -4144,7 +4780,9 @@
     "Weekly Off": "None",
     "Significance": "Nature",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 28.5,
+    "Longitude": 94.9
   },
   {
     "State": "Gujarat",
@@ -4157,7 +4795,9 @@
     "Weekly Off": "Monday",
     "Significance": "Religious",
     "DSLR Allowed": "No",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 27.02,
+    "Longitude": 92.6
   },
   {
     "State": "Uttar Pradesh",
@@ -4170,7 +4810,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Afternoon"
+    "Best Time to visit": "Afternoon",
+    "Latitude": 27.1795,
+    "Longitude": 78.0211
   },
   {
     "State": "Madhya Pradesh",
@@ -4183,7 +4825,9 @@
     "Weekly Off": "Monday",
     "Significance": "Cultural",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 23.2416,
+    "Longitude": 77.4028
   },
   {
     "State": "Rajasthan",
@@ -4196,7 +4840,9 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "Morning"
+    "Best Time to visit": "Morning",
+    "Latitude": 26.9255,
+    "Longitude": 75.8236
   },
   {
     "State": "Rajasthan",
@@ -4209,6 +4855,8 @@
     "Weekly Off": "None",
     "Significance": "Historical",
     "DSLR Allowed": "Yes",
-    "Best Time to visit": "All"
+    "Best Time to visit": "All",
+    "Latitude": 26.9124,
+    "Longitude": 75.8195
   }
 ]

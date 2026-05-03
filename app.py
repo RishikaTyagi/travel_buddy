@@ -1,7 +1,14 @@
 from flask import Flask, render_template, request, jsonify, session, redirect, url_for, send_from_directory
 import os
+from dotenv import load_dotenv
+import google.generativeai as genai
 import database
 import logic_engine
+
+load_dotenv()
+
+# Configure Gemini
+genai.configure(api_key=os.environ.get("GEMINI_API_KEY"))
 
 app = Flask(__name__)
 app.secret_key = 'travel_buddy_super_secret_key'
@@ -62,7 +69,9 @@ def logout():
 def trip_input():
     if 'user_id' not in session:
         return redirect(url_for('login'))
-    return render_template('trip_input.html', name=session.get('user_name'))
+    places_data, _, _ = logic_engine.load_data()
+    cities = sorted(list(set(p.get('City') for p in places_data if p.get('City'))))
+    return render_template('trip_input.html', name=session.get('user_name'), cities=cities)
 
 @app.route('/result', methods=['POST'])
 def result():
@@ -137,6 +146,18 @@ def api_recalculate():
             'food_cost': food_cost
         }
     })
+
+@app.route('/previous_trips')
+def previous_trips():
+    if 'user_id' not in session:
+        return redirect(url_for('login'))
+    return render_template('previous_trips.html', name=session.get('user_name'))
+
+@app.route('/view_offline_trip')
+def view_offline_trip():
+    if 'user_id' not in session:
+        return redirect(url_for('login'))
+    return render_template('view_offline_trip.html', name=session.get('user_name'))
 
 if __name__ == '__main__':
     port = int(os.environ.get('PORT', 5000))

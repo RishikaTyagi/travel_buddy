@@ -1,0 +1,156 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<style>
+    .result-grid { display: grid; grid-template-columns: 1fr 300px; gap: 20px; }
+    .day-section { background: var(--card-bg); border: 1px solid var(--border-color); padding: 20px; border-radius: 12px; margin-top: 20px; }
+    .item-card { display: flex; align-items: center; background: rgba(0,0,0,0.05); border: 1px solid var(--border-color); border-radius: 8px; padding: 10px; margin-top: 15px; gap: 15px; }
+    .item-img { width: 100px; height: 100px; object-fit: cover; border-radius: 8px; }
+    .item-info { flex: 1; }
+    .badge { background: var(--accent-color); color: white; padding: 3px 8px; border-radius: 12px; font-size: 0.7em; }
+    .budget-panel { position: sticky; top: 80px; background: var(--card-bg); border: 2px solid var(--border-color); padding: 20px; border-radius: 12px; }
+    @media(max-width: 768px) {
+        .result-grid { grid-template-columns: 1fr; }
+        .budget-panel { position: static; }
+        .item-card { flex-direction: column; text-align: center; }
+        .item-img { width: 100%; height: 150px; }
+    }
+</style>
+
+<div class="result-grid" id="main-content" style="display:none;">
+    <div id="itinerary-container">
+        <!-- Rendered via JS -->
+    </div>
+    <div>
+        <div class="budget-panel" id="budget-container">
+            <!-- Rendered via JS -->
+        </div>
+    </div>
+</div>
+<div id="loading-message" style="text-align: center; margin-top: 50px;">
+    <h2>Loading Offline Trip...</h2>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/db.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', async () => {
+        const urlParams = new URLSearchParams(window.location.search);
+        const tripId = urlParams.get('id');
+        
+        if (!tripId) {
+            document.getElementById('loading-message').innerHTML = "Invalid Trip ID.";
+            return;
+        }
+        
+        try {
+            const trip = await window.getTrip(tripId);
+            if (!trip) {
+                document.getElementById('loading-message').innerHTML = "Trip not found in offline DB.";
+                return;
+            }
+            renderTrip(trip);
+            document.getElementById('loading-message').style.display = 'none';
+            document.getElementById('main-content').style.display = 'grid';
+        } catch (e) {
+            console.error(e);
+            document.getElementById('loading-message').innerHTML = "Error loading trip from DB.";
+        }
+    });
+
+    function renderTrip(trip) {
+        const data = trip.data;
+        const params = trip.params;
+
+        // 1. Render Left panel (Itinerary)
+        let html = `<h2>Accommodation</h2>
+        <div class="item-card">
+            <img src="${data.stay.image_url}" class="item-img" alt="Stay">
+            <div class="item-info">
+                <h3>${data.stay.Accomadation_Type} in ${data.stay.City}</h3>
+                <p>Est. Price: <span class="badge">₹${data.stay.Accomdation_Cost}</span></p>
+            </div>
+        </div>
+        <h2 style="margin-top: 30px;">Day-wise Itinerary</h2>`;
+
+        data.itinerary.forEach(day => {
+            html += `<div class="day-section">
+                <h3>Day ${day.day}</h3>
+                <div style="display:flex; flex-direction:column; gap:10px;">
+                    <h4>Places to Visit</h4>`;
+            
+            day.places.forEach(p => {
+                html += `<div class="item-card">
+                    <img src="${p.image_url}" class="item-img" alt="Place">
+                    <div class="item-info">
+                        <h4 style="margin:0;">${p.Name} <span class="badge">${p.Type}</span></h4>
+                        <p style="margin:5px 0; font-size:0.9em; opacity:0.8;">Entry: ₹${p['Entrance Fee in INR'] || 0} | Time: ${p['time needed to visit in hrs'] || '?'} hrs</p>
+                    </div>
+                </div>`;
+            });
+            
+            html += `<h4>Dining Experiences</h4>`;
+            day.food.forEach((f, idx) => {
+                html += `<div class="item-card">
+                    <img src="${f.image_url}" class="item-img" alt="Food">
+                    <div class="item-info">
+                        <h4 style="margin:0;">${f.Restaurant} <span class="badge">Meal ${idx+1}</span></h4>
+                        <p style="margin:5px 0; font-size:0.9em; opacity:0.8;">Avg Price: ₹${f.Price}</p>
+                    </div>
+                </div>`;
+            });
+
+            if(day.transport) {
+                html += `<h4 style="margin-top: 15px;">Daily Travel Estimate</h4>
+                <div class="item-card" style="background: rgba(46, 204, 113, 0.1); border-color: #2ecc71;">
+                    <div class="item-info">
+                        <h4 style="margin:0;">🚗 Transport Mode: ${day.transport.mode}</h4>
+                        <p style="margin:5px 0; font-size:0.9em; opacity:0.8;">Estimated Distance: ${day.transport.distance_km} KM</p>
+                        <p style="margin:0; font-size:0.9em; font-weight: bold;">Est. Cost: <span class="badge" style="background: #27ae60;">₹${day.transport.cost}</span></p>
+                    </div>
+                </div>`;
+            }
+
+            html += `</div></div>`;
+        });
+        document.getElementById('itinerary-container').innerHTML = html;
+
+        // 2. Render Right Panel (Budget)
+        let budgetHtml = `<h2>Trip Summary (Offline)</h2>
+        <div class="status-badge" style="background: #34495e; color: white;">Offline View</div>
+        <hr style="border-color: var(--border-color); margin: 20px 0;">
+        <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+            <span>Total Budget Limit:</span>
+            <strong>₹${params.budget}</strong>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+            <span>Calculated Cost:</span>
+            <strong>₹${data.total_cost}</strong>
+        </div>
+        <hr style="border-color: var(--border-color); margin: 20px 0;">
+        <h4 style="margin-bottom:10px;">Breakdown</h4>
+        <div style="display:flex; justify-content:space-between; font-size:0.9em; margin-bottom:5px;">
+            <span>Accommodation:</span>
+            <span>₹${data.breakdown.stay_cost}</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-size:0.9em; margin-bottom:5px;">
+            <span>Places/Activities:</span>
+            <span>₹${data.breakdown.places_cost}</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-size:0.9em; margin-bottom:5px;">
+            <span>Dining:</span>
+            <span>₹${data.breakdown.food_cost}</span>
+        </div>`;
+        
+        if (data.breakdown.transport_cost) {
+            budgetHtml += `<div style="display:flex; justify-content:space-between; font-size:0.9em;">
+                <span>Transport:</span>
+                <span>₹${data.breakdown.transport_cost}</span>
+            </div>`;
+        }
+        
+        document.getElementById('budget-container').innerHTML = budgetHtml;
+    }
+</script>
+{% endblock %}

@@ -22,6 +22,7 @@
             
             {% if session.get('user_id') %}
             <a href="javascript:history.back()" class="btn btn-secondary">Back</a>
+            <a href="{{ url_for('previous_trips') }}" class="btn btn-secondary">Previous Trips</a>
             <a href="{{ url_for('trip_input') }}" class="btn btn-secondary">Plan New Trip</a>
             <a href="{{ url_for('logout') }}" class="btn btn-primary">Logout</a>
             {% endif %}

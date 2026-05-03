@@ -1,0 +1,22 @@
+
+
+# Ignoring Environment Variables
+.env.local
+.env
+.env*
+
+# Ignoring Python Virtual Environment
+venv
+.venv
+.env
+env/
+.env.local
+# Ignoring Python Cache
+__pycache__/
+__pycache__
+*.pyc
+
+# Ignoring Local Databases
+*.db
+*.sqlite3
+travel_buddy.db

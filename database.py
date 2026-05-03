@@ -1,5 +1,6 @@
 import sqlite3
 import os
+from werkzeug.security import generate_password_hash, check_password_hash
 
 DB_PATH = os.path.join(os.path.dirname(__file__), 'travel_buddy.db')
 
@@ -27,19 +28,24 @@ def init_db():
 def register_user(name, email, phone, password, gender, age):
     conn = get_db_connection()
     try:
+        hashed_pw = generate_password_hash(password)
         conn.execute('''
             INSERT INTO users (name, email, phone, password, gender, age)
             VALUES (?, ?, ?, ?, ?, ?)
-        ''', (name, email, phone, password, gender, age))
+        ''', (name, email, phone, hashed_pw, gender, age))
         conn.commit()
         success = True
     except sqlite3.IntegrityError:
-        success = False # Email already exists
+        success = False  # Email already exists
     conn.close()
     return success
 
 def verify_user(email, password):
     conn = get_db_connection()
-    user = conn.execute('SELECT * FROM users WHERE email = ? AND password = ?', (email, password)).fetchone()
+    user = conn.execute(
+        'SELECT * FROM users WHERE email = ?', (email,)
+    ).fetchone()
     conn.close()
-    return user
+    if user and check_password_hash(user['password'], password):
+        return user
+    return None

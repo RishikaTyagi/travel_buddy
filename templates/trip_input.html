@@ -1,24 +1,78 @@
 {% extends 'base.html' %}
 
 {% block content %}
+
+<!-- AI Generation Loading Overlay -->
+<div id="ai-loading-overlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(5,11,20,0.95); z-index:9999; justify-content:center; align-items:center; flex-direction:column; gap:24px;">
+    <div style="text-align:center; max-width: 480px; padding: 20px;">
+        <div style="font-size: 3.5rem; margin-bottom: 16px; animation: floatEmoji 2s ease-in-out infinite;">🤖</div>
+        <h2 id="ai-loading-msg" style="color:#ccd6f6; font-size:1.4rem; margin-bottom:12px; transition: opacity 0.5s;">Analyzing your travel preferences...</h2>
+        <p style="color:#8892b0; font-size:0.9rem; margin-bottom:32px;">Your AI Travel Buddy is crafting the perfect itinerary</p>
+        
+        <div style="display:flex; gap:12px; justify-content:center; margin-bottom:32px;">
+            <div class="ai-dot" style="animation-delay: 0s;"></div>
+            <div class="ai-dot" style="animation-delay: 0.2s;"></div>
+            <div class="ai-dot" style="animation-delay: 0.4s;"></div>
+        </div>
+
+        <div style="background:rgba(59,130,246,0.1); border:1px solid rgba(59,130,246,0.3); border-radius:12px; padding:16px; text-align:left;">
+            <div class="ai-step active" id="step1">✅ Understanding your budget & preferences</div>
+            <div class="ai-step" id="step2">⏳ Selecting top-rated places to visit</div>
+            <div class="ai-step" id="step3">⏳ Finding great dining experiences</div>
+            <div class="ai-step" id="step4">⏳ Calculating optimal transport routes</div>
+            <div class="ai-step" id="step5">⏳ Finalizing your personalized plan</div>
+        </div>
+    </div>
+</div>
+
+<style>
+    @keyframes floatEmoji {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-12px); }
+    }
+    .ai-dot {
+        width: 12px; height: 12px;
+        background: #3b82f6;
+        border-radius: 50%;
+        animation: dotBounce 1.2s ease-in-out infinite;
+    }
+    @keyframes dotBounce {
+        0%, 100% { transform: translateY(0); opacity: 1; }
+        50% { transform: translateY(-14px); opacity: 0.5; }
+    }
+    .ai-step {
+        padding: 8px 0;
+        color: #8892b0;
+        font-size: 0.88rem;
+        border-bottom: 1px solid rgba(59,130,246,0.15);
+        transition: all 0.4s ease;
+    }
+    .ai-step:last-child { border-bottom: none; }
+    .ai-step.active { color: #ccd6f6; font-weight: 600; }
+    .ai-step.done { color: #22c55e; }
+</style>
+
 <div style="display: flex; justify-content: center; margin-top: 2rem;">
     <div class="card" style="width: 100%; max-width: 600px;">
-        <h2>Plan Your Next Adventure, {{ name }}!</h2>
-        <p style="opacity: 0.8; margin-bottom: 20px;">Tell us your preferences and we'll craft the perfect itinerary within your budget.</p>
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:8px;">
+            <span style="font-size:1.8rem;">✈️</span>
+            <div>
+                <h2 style="margin:0;">Plan Your Next Adventure, {{ name }}!</h2>
+                <p style="opacity: 0.7; margin:4px 0 0; font-size:0.9rem;">Your AI Travel Buddy will craft the perfect itinerary within your budget.</p>
+            </div>
+        </div>
         
-        <form method="POST" action="{{ url_for('result') }}" style="display: flex; flex-direction: column; gap: 15px;">
+        <hr style="border-color: var(--border-color); margin: 20px 0;">
+
+        <form id="trip-form" method="POST" action="{{ url_for('result') }}" style="display: flex; flex-direction: column; gap: 15px;">
             <div class="input-group">
                 <label>Destination City</label>
-                <select name="city" required style="padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border-color); background: transparent; color: var(--text-primary);">
-                    <option value="Delhi" style="color: black;">Delhi</option>
-                    <option value="Mumbai" style="color: black;">Mumbai</option>
-                    <option value="Bangalore" style="color: black;">Bangalore</option>
-                    <option value="Hyderabad" style="color: black;">Hyderabad</option>
-                    <option value="Kolkata" style="color: black;">Kolkata</option>
-                    <option value="Goa" style="color: black;">Goa</option>
-                    <option value="Manali" style="color: black;">Manali</option>
-                    <!-- Add more as needed based on data -->
-                </select>
+                <input type="text" name="city" id="city-input" list="city_options" required placeholder="Enter or select a city..." style="padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border-color); background: transparent; color: var(--text-primary);">
+                <datalist id="city_options">
+                    {% for city in cities %}
+                    <option value="{{ city }}"></option>
+                    {% endfor %}
+                </datalist>
             </div>
             
             <div style="display: flex; gap: 15px;">
@@ -38,7 +92,7 @@
             </div>
 
             <div class="input-group">
-                <label>Preferred Place Types (Comma separated)</label>
+                <label>Preferred Place Types <span style="opacity:0.6; font-weight:400;">(comma separated)</span></label>
                 <input type="text" name="preferences" placeholder="e.g. Temple, Historical, Beach">
             </div>
 
@@ -54,8 +108,72 @@
                 </select>
             </div>
 
-            <button type="submit" class="btn btn-primary" style="margin-top: 10px; font-size: 1.1em; padding: 1rem;">Generate Itinerary ✈️</button>
+            <button type="submit" id="generate-btn" class="btn btn-primary" style="margin-top: 10px; font-size: 1.1em; padding: 1rem;">
+                🧠 Generate AI Itinerary
+            </button>
         </form>
     </div>
 </div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    const messages = [
+        "Analyzing your travel preferences...",
+        "Selecting top-rated attractions in your city...",
+        "Discovering great local restaurants...",
+        "Calculating optimal transport routes with OSRM...",
+        "Fitting everything perfectly within your budget...",
+        "Almost done! Putting it all together..."
+    ];
+
+    const steps = ['step1','step2','step3','step4','step5'];
+
+    document.getElementById('trip-form').addEventListener('submit', function(e) {
+        const overlay = document.getElementById('ai-loading-overlay');
+        overlay.style.display = 'flex';
+
+        let msgIdx = 0;
+        let stepIdx = 0;
+
+        // Animate loading messages
+        function nextMsg() {
+            if (msgIdx < messages.length) {
+                document.getElementById('ai-loading-msg').style.opacity = 0;
+                setTimeout(() => {
+                    document.getElementById('ai-loading-msg').textContent = messages[msgIdx++];
+                    document.getElementById('ai-loading-msg').style.opacity = 1;
+                }, 300);
+            }
+        }
+
+        // Animate steps
+        function nextStep() {
+            if (stepIdx < steps.length) {
+                const el = document.getElementById(steps[stepIdx]);
+                if (el) {
+                    el.classList.remove('active');
+                    el.classList.add('done');
+                    el.textContent = el.textContent.replace('⏳', '✅');
+                    stepIdx++;
+                    if (stepIdx < steps.length) {
+                        document.getElementById(steps[stepIdx]).classList.add('active');
+                        document.getElementById(steps[stepIdx]).textContent =
+                            document.getElementById(steps[stepIdx]).textContent.replace('⏳','🔄');
+                    }
+                }
+            }
+        }
+
+        nextMsg();
+        const msgInterval = setInterval(nextMsg, 1800);
+        const stepInterval = setInterval(nextStep, 2200);
+
+        // Cleanup after 12s as failsafe
+        setTimeout(() => {
+            clearInterval(msgInterval);
+            clearInterval(stepInterval);
+        }, 12000);
+    });
+</script>
 {% endblock %}

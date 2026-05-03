@@ -25,8 +25,8 @@ if not exist venv (
 echo [2/3] Activating virtual environment and installing Flask...
 call venv\Scripts\activate.bat
 
-:: Install Flask
-python -m pip install flask --quiet
+:: Install dependencies based on requirements.txt
+python -m pip install -r requirements.txt
 
 :: Run the application
 echo [3/3] Starting Travel Buddy Server!

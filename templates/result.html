@@ -15,9 +15,9 @@
         background: var(--card-bg);
         border: 2px solid var(--border-color);
         padding: 20px;
-        border-radius: 12px;
-        backdrop-filter: blur(10px);
-        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        border-radius: 16px;
+        backdrop-filter: blur(16px);
+        box-shadow: 0 4px 24px rgba(59,130,246,0.15);
     }
     
     .status-badge {
@@ -110,12 +110,14 @@
     #modal-content {
         background: var(--bg-primary);
         color: var(--text-primary);
-        padding: 20px;
-        border-radius: 12px;
+        padding: 24px;
+        border-radius: 16px;
+        border: 1px solid var(--border-color);
         width: 90%;
         max-width: 500px;
         max-height: 80vh;
         overflow-y: auto;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.5);
     }
     
     .alt-item {
@@ -133,6 +135,14 @@
         .item-img { width: 100%; height: 150px; }
     }
 </style>
+
+{% if data.warning %}
+<div class="result-grid" style="grid-template-columns: 1fr; margin-bottom: 20px;">
+    <div style="background: rgba(231, 76, 60, 0.2); border: 1px solid #e74c3c; border-radius: 8px; padding: 15px; color: #fff; text-align: center;">
+        <strong style="color: #ffcccc;">🤖 AI Notice:</strong> {{ data.warning }}
+    </div>
+</div>
+{% endif %}
 
 <div class="result-grid">
     <!-- Left Column: Itinerary -->
@@ -188,6 +198,19 @@
                     </div>
                 </div>
                 {% endfor %}
+                
+                <!-- Transport -->
+                <h4 style="margin-top: 15px;">Daily Travel Estimate</h4>
+                <div class="item-card" id="transport-card-{{ day_plan.day }}" style="background: rgba(46, 204, 113, 0.1); border-color: #2ecc71;">
+                    <div class="item-info">
+                        <h4 style="margin:0;">🚗 Transport Mode: {{ day_plan.transport.mode }}</h4>
+                        <p style="margin:5px 0; font-size:0.9em; opacity:0.8;">Estimated Distance: {{ day_plan.transport.distance_km }} KM</p>
+                        <p style="margin:0; font-size:0.9em; font-weight: bold;">Est. Cost: <span class="badge" style="background: #27ae60;">₹{{ day_plan.transport.cost }}</span></p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="btn btn-secondary btn-sm" onclick="openAlternatives('transport', '{{ day_plan.transport.mode }}', 0, {{ day_plan.day }})">Change Mode</button>
+                    </div>
+                </div>
             </div>
         </div>
         {% endfor %}
@@ -234,6 +257,12 @@
                 <span>Dining:</span>
                 <span id="ui-food-cost">₹{{ data.breakdown.food_cost }}</span>
             </div>
+            <div style="display:flex; justify-content:space-between; font-size:0.9em; margin-top:5px;">
+                <span>Transport:</span>
+                <span id="ui-transport-cost">₹{{ data.breakdown.transport_cost }}</span>
+            </div>
+            
+            <button class="btn btn-primary" style="width: 100%; margin-top: 20px;" onclick="saveTripToDB()">Save Trip Offline 💾</button>
         </div>
     </div>
 </div>
@@ -252,22 +281,75 @@
 {% endblock %}
 
 {% block scripts %}
+<script src="/static/js/db.js"></script>
 <script>
-    // Hold the live state in JS to perform swaps and re-calc API calls easily
-    // Note: To support full page re-render cleanly without a complex SPA framework, 
+    // Note: Live state handling
     // we'll actually let the server do the heavy lifting of state, or we orchestrate it here.
     // For this build, we syncstate back to the server with a POST, or we just mutate our local json and submit a re-render.
     
     // We will save the complex State locally:
     let tripData = {{ data | tojson | safe }};
-    const city = "{{ params.city }}";
+    const tripParams = {{ params | tojson | safe }}; // renamed from params to tripParams to avoid IDE lint warning
+    const city = tripParams.city;
+    
+    function saveTripToDB() {
+        if(typeof window.saveTrip === 'function') {
+            window.saveTrip(tripData, tripParams).then(() => {
+                alert("Trip saved successfully for offline viewing!");
+            }).catch(e => {
+                if (e.message !== "User cancelled deletion") {
+                    console.error("DB Error:", e);
+                }
+            });
+        } else {
+            alert("Offline storage script not loaded.");
+        }
+    }
     
     let currentSwapTarget = { type: null, idx: null, day: null };
 
     function openAlternatives(type, currentName, idx, day) {
         currentSwapTarget = { type, idx, day };
         document.getElementById('modal-overlay').style.display = 'flex';
-        document.getElementById('modal-list').innerHTML = 'Loading alternatives from logic engine...';
+        const listDiv = document.getElementById('modal-list');
+        
+        if (type === 'transport') {
+            listDiv.innerHTML = '';
+            document.getElementById('modal-title').innerText = 'Select Transport Mode';
+            const modes = [
+                { mode: 'Cab', fare: '₹25/km', comfort: 'High', avail: 'High' },
+                { mode: 'Auto', fare: '₹15/km', comfort: 'Medium', avail: 'High' },
+                { mode: 'Public', fare: '₹10/km', comfort: 'Low', avail: 'Medium' }
+            ];
+            modes.forEach(m => {
+                if (m.mode !== currentName) {
+                    const div = document.createElement('div');
+                    div.className = 'alt-item';
+                    div.innerHTML = `
+                        <div>
+                            <strong>${m.mode}</strong><br>
+                            <span style="font-size:0.8em; opacity:0.8;">Fare: ${m.fare} | Comfort: ${m.comfort} | Availability: ${m.avail}</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm" onclick='applyTransportSwap("${m.mode}")'>Select</button>
+                    `;
+                    listDiv.appendChild(div);
+                }
+            });
+            return;
+        }
+
+        document.getElementById('modal-title').innerText = 'Select Alternative';
+        const skeletonHTML = `
+            <div class="item-card skeleton-card" style="display:flex; gap:12px; margin-bottom:12px;">
+                <div class="skeleton skeleton-img"></div>
+                <div style="flex:1;">
+                    <div class="skeleton skeleton-line long"></div>
+                    <div class="skeleton skeleton-line short"></div>
+                    <div class="skeleton skeleton-line" style="width:40%;"></div>
+                </div>
+            </div>`.repeat(3);
+        listDiv.innerHTML = skeletonHTML;
+        
         
         fetch(`/api/alternatives?city=${encodeURIComponent(city)}&type=${type}&current_name=${encodeURIComponent(currentName)}`)
             .then(res => res.json())
@@ -311,6 +393,36 @@
         document.getElementById('modal-overlay').style.display = 'none';
     }
 
+    function applyTransportSwap(newMode) {
+        closeModal();
+        let { day } = currentSwapTarget;
+        
+        // Mutate local state
+        let dist = tripData.itinerary[day-1].transport.distance_km;
+        let rate = newMode === 'Cab' ? 25 : (newMode === 'Auto' ? 15 : 10);
+        let params_people = tripParams.people || 1;
+        
+        tripData.itinerary[day-1].transport.mode = newMode;
+        tripData.itinerary[day-1].transport.cost = Math.round(dist * rate * params_people);
+        
+        // Re-render UI
+        const tc = document.getElementById(`transport-card-${day}`);
+        if(tc) {
+            tc.innerHTML = `
+                <div class="item-info">
+                    <h4 style="margin:0;">🚗 Transport Mode: ${newMode}</h4>
+                    <p style="margin:5px 0; font-size:0.9em; opacity:0.8;">Estimated Distance: ${dist} KM</p>
+                    <p style="margin:0; font-size:0.9em; font-weight: bold;">Est. Cost: <span class="badge" style="background: #27ae60;">₹${tripData.itinerary[day-1].transport.cost}</span></p>
+                </div>
+                <div class="item-actions">
+                    <button class="btn btn-secondary btn-sm" onclick="openAlternatives('transport', '${newMode}', 0, ${day})">Change Mode</button>
+                </div>
+            `;
+        }
+        
+        recalcTotals();
+    }
+
     function applySwap(newItem) {
         closeModal();
         let { type, idx, day } = currentSwapTarget;
@@ -323,6 +435,11 @@
         } else if (type === 'food') {
             tripData.itinerary[day-1].food[idx] = newItem;
         }
+        
+        recalcTotals(type, idx, day, newItem);
+    }
+    
+    function recalcTotals(type=null, idx=null, day=null, newItem=null) {
         
         // Prepare data for recalculate API
         let flatPlaces = [];
@@ -349,10 +466,16 @@
             document.getElementById('ui-stay-cost').innerText = `₹${newData.breakdown.stay_cost}`;
             document.getElementById('ui-places-cost').innerText = `₹${newData.breakdown.places_cost}`;
             document.getElementById('ui-food-cost').innerText = `₹${newData.breakdown.food_cost}`;
+            if(document.getElementById('ui-transport-cost')) {
+                document.getElementById('ui-transport-cost').innerText = `₹${newData.breakdown.transport_cost || 0}`;
+            }
             
             const badge = document.getElementById('budget-status');
             badge.innerText = newData.status;
             badge.className = 'status-badge ' + (newData.status.includes('Over') ? 'over' : (newData.status.includes('Near') ? 'near' : 'ok'));
+            
+            // Only re-render the swapped item if we actually passed one
+            if(!newItem) return;
             
             // Render specific DOM node Directly
             if (type === 'stay') {
